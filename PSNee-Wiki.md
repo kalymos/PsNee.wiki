@@ -15,9 +15,9 @@ These two branch is the same wiring multimode MultiMode.
 The most complete source I've found for photos of wiring
 http://darius-saturn.com/forum/viewtopic.php?f=174&p=153908#p153905.
 
-The conversion, MultiMode pin = Arduino pin.
+The conversion, MultiMode pin = PsNee pin.
 
-        MultiMode V3                  PSNee v6                   PlayStation
+        MultiMode V3                  PsNee v6                   PlayStation
     chip pin     name            Arduino pin      name      ps pin         name
 
     pin-1  = 3.5v              = Arduino pin-vin = 3.5v     3.5v         = supply
