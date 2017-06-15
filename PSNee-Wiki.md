@@ -32,7 +32,7 @@ The conversion, MultiMode pin = Arduino pin.
 
 ------------------------------------------------------------------------------
 
-The branch ramen33 of psxdev.net is notably diferante, the wiring changes for a great part.
+The branch ramen3 of psxdev.net is notably diferante, the wiring changes for a great part.
 
 For now some photos are available on 
 http://www.psxdev.net/forum/viewtopic.php?f=47&t=1262
