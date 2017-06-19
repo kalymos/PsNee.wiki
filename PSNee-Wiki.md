@@ -8,9 +8,9 @@ There are 3 branches in the project they have all their usefulness.
 
 The master is the branch (historical) there are two versions, which have different compatibliter.
 
-The branch postal2201 is optimized for attiny.
+The branch postal2201 is optimized for attiny 13A.
 
-These two branch is the same wiring multimode MultiMode. 
+These two branch is the same wiring to MultiMode. 
 
 The most complete source I've found for photos of wiring
 http://darius-saturn.com/forum/viewtopic.php?f=174&p=153908#p153905.
@@ -20,14 +20,14 @@ The conversion, MultiMode pin = PsNee pin.
         MultiMode V3                  PsNee v6                   PlayStation
     chip pin     name            Arduino pin      name      ps pin         name
 
-    pin-1  = 3.5v              = Arduino pin-vin = 3.5v     3.5v         = supply
-    pin-2  = stealth signal                                 IC304.Pin-44 = XLAT
-                                                            IC102.Pin-15 = D2
-    pin-4  = reset line                                     Ic102.Pin-31 = A18
-    pin-5  = « Gate »          = Arduino pin-9   = gate     IC732.Pin-5  = sync
-    pin-6  = data output       = Arduino pin-8   = data     IC732.Pin-42 = CEO
-    pin-7  = dooor signal      = Arduino pin-10  = lid      IC304.Pin-19 = DOOR
-    pin-8  = gnd               = Arduino Pin-Gnd = gnd      GND          = gnd
+    pin-1  = 3.5v              Arduino pin-vin = 3.5v     3.5v         = supply
+    pin-2  = stealth signal                               IC304.Pin-44 = XLAT
+                                                          IC102.Pin-15 = D2
+    pin-4  = reset line                                   Ic102.Pin-31 = A18
+    pin-5  = « Gate »          Arduino pin-9   = gate     IC732.Pin-5  = SYNC
+    pin-6  = data output       Arduino pin-8   = data     IC732.Pin-42 = CEO
+    pin-7  = dooor signal      Arduino pin-10  = lid      IC304.Pin-19 = DOOR
+    pin-8  = gnd               Arduino Pin-Gnd = gnd      GND          = gnd
         
 
 ------------------------------------------------------------------------------
