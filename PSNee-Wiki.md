@@ -22,8 +22,8 @@ The conversion, MultiMode pin = PsNee pin.
 
     pin-1  = 3.5v              Arduino pin-vin = 3.5v     3.5v         = supply
     pin-2  = stealth signal                               IC304.Pin-44 = XLAT
-                                                          IC102.Pin-15 = D2
-    pin-4  = reset line                                   Ic102.Pin-31 = A18
+                               Arduino pin 12             IC102.Pin-15 = D2
+    pin-4  = reset line        Arduino pin 11             Ic102.Pin-31 = A18
     pin-5  = « Gate »          Arduino pin-9   = gate     IC732.Pin-5  = SYNC
     pin-6  = data output       Arduino pin-8   = data     IC732.Pin-42 = CEO
     pin-7  = dooor signal      Arduino pin-10  = lid      IC304.Pin-19 = DOOR
