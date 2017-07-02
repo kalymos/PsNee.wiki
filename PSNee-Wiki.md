@@ -24,7 +24,7 @@ The conversion, MultiMode pin = PsNee pin.
     pin-2  = stealth signal                               IC304.Pin-44 = XLT
     pin-3  =                   Arduino pin 12  = biosD2   IC102.Pin-15 = D2
     pin-4  = reset line        Arduino pin 11  = biosA18  Ic102.Pin-31 = A18
-    pin-5  = « Gate »          Arduino pin-9   = gate     IC732.Pin-5  = EXCK
+    pin-5  = « Gate »          Arduino pin-9   = gate     IC732.Pin-5  = WFCK
     pin-6  = data output       Arduino pin-8   = data     IC732.Pin-42 = CEI
     pin-7  = dooor signal      Arduino pin-10  = lid      IC304.Pin-19 = DOOR
     pin-8  = gnd               Arduino Pin-Gnd = gnd      GND          = gnd
@@ -38,13 +38,13 @@ For now some photos are available on
 http://www.psxdev.net/forum/viewtopic.php?f=47&t=1262
 
 
-        MultiMode V3                 PSNee ramen3          PlayStation
-     chip pin     name         Arduino pin      name      ps pin         Name
+        MultiMode V3                 PSNee ramen3                PlayStation
+     chip pin     name         Arduino pin      name          ps pin         Name
  
-    pin-1  = 3.5v              Arduino pin-vin = 3.5v     3.5v         = supply
+    pin-1  = 3.5v              Arduino pin-vin = 3.5v         3.5v         = supply
 
-                                   
-    pin-6  = data output       Arduino pin-8   = data     IC732.Pin-42 = CEO
-                               Arduino pin-10  = SUBQ     IC304.Pin-24 = SUBQ
-                               Arduino pin-11  = SQCK     IC304.Pin-26 = SQCK
-    pin-8  = gnd               Arduino Pin-Gnd = gnd      GND          = gnd
+    pin-5  = « Gate »          Arduino pin-8   = gate_wfck 9  IC732.Pin-5  = WFCK           
+    pin-6  = data output       Arduino pin-8   = data 8       IC732.Pin-42 = CEO
+                               Arduino pin-10  = subq 7       IC304.Pin-24 = SUBQ
+                               Arduino pin-11  = sqck 6       IC304.Pin-26 = SQCK
+    pin-8  = gnd               Arduino Pin-Gnd = gnd          GND          = gnd
