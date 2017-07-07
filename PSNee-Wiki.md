@@ -25,7 +25,7 @@ The conversion, MultiMode pin = PsNee pin.
     pin-3  =                   Arduino pin 12  = biosD2   IC102.Pin-15 = D2
     pin-4  = reset line        Arduino pin 11  = biosA18  Ic102.Pin-31 = A18
     pin-5  = « Gate »          Arduino pin-9   = gate     IC732.Pin-5  = WFCK
-    pin-6  = data output       Arduino pin-8   = data     IC732.Pin-42 = CEI
+    pin-6  = data output       Arduino pin-8   = data     IC732.Pin-42 = CE0
     pin-7  = dooor signal      Arduino pin-10  = lid      IC304.Pin-19 = DOOR
     pin-8  = gnd               Arduino Pin-Gnd = gnd      GND          = gnd
         
