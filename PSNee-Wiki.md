@@ -30,19 +30,19 @@ The conversion, MultiMode pin = PsNee pin.
 
 ------------------------------------------------------------------------------
 
-The branch psxdev.net is notably diferante, the wiring changes for a great part.
+The psxdev.dev branch is completely redesigned, it has a serial output for debugging, the wiring is redesign, it works on the Arduino uno, mini pro ..., and the Attiny 45, 85, for the moment the 25 are not suport for now.
 
 For now some photos are available on 
 http://www.psxdev.net/forum/viewtopic.php?f=47&t=1262
 
 
-        MultiMode V3                 PSNee psxdev                PlayStation
-     chip pin     name         Arduino pin      name          ps pin         Name
+           PSNee psxdev                PlayStation
+      Arduino   Atinny  name          ps pin         Name
  
-    pin-1  = 3.5v              Arduino pin-vin = 3.5v         3.5v         = supply
-
-    pin-5  = « Gate »          Arduino pin-9   = gate_wfck 9  IC732.Pin-5  = WFCK           
-    pin-6  = data output       Arduino pin-8   = data 8       IC732.Pin-42 = CEO
-                               Arduino pin-7   = subq 7       IC304.Pin-24 = SUBQ
-                               Arduino pin-6   = sqck 6       IC304.Pin-26 = SQCK
-    pin-8  = gnd               Arduino Pin-Gnd = gnd          GND          = gnd
+      pin-vin = VCC = 3.5v         3.5v         = supply
+                3   = debugtx
+      pin-9   = 4   = gate_wfck 9  IC732.Pin-5  = WFCK           
+      pin-8   = 2   = data 8       IC732.Pin-42 = CEO
+      pin-7   = 1   = subq 7       IC304.Pin-24 = SUBQ
+      pin-6   = 0   = sqck 6       IC304.Pin-26 = SQCK
+      Pin-Gnd = GND = gnd          GND          = gnd
