@@ -30,7 +30,7 @@ The conversion, MultiMode pin = PsNee pin.
 
 ------------------------------------------------------------------------------
 
-The psxdev.dev branch is completely redesigned, it has a serial output for debugging, the wiring is redesign, it works on the Arduino uno, mini pro ..., and the Attiny 45, 85, for the moment the 25 are not suport for now.
+The psxdev.dev branch is completely redesigned, it has a serial output for debugging, the wiring is redesign, it works on the Arduino uno, mini pro ..., and the Attiny 45, 85, for the moment the 25 are not suport.
 
 For now some photos are available on 
 http://www.psxdev.net/forum/viewtopic.php?f=47&t=1262
