@@ -6,7 +6,7 @@ There are 3 branches in the project they have all their usefulness.
 
 The master is the branch (historical) there are two versions, which have different compatibliter.
 
-The branch postal2201 is optimized for attiny 13A.
+The branch AttyNee  is optimized for attiny 13A (It would seem less buggy than the master).
 
 These two branch is the same wiring to MultiMode. 
 
