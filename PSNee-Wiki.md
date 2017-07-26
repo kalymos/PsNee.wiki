@@ -1,6 +1,6 @@
 # PsNee is a project built around the Arduino, for the removal of the protection of the PlayStation 1, in order to play the backup of you games.
 # 
-There are 3 branches in the project they have all their usefulness.
+There are 3 branches in the project.
 
 ------------------------------------------------------------------------------
 
