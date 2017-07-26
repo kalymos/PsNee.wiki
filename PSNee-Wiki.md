@@ -37,8 +37,7 @@ The historical branch PsNee v6 (She is a bit buggy).
 
 These two branch is the same wiring to MultiMode. 
 
-The most complete source I've found for photos of wiring
-http://darius-saturn.com/forum/viewtopic.php?f=174&p=153908#p153905.
+The photos can be found in the directory
 
 The conversion, MultiMode pin = PsNee pin.
 
