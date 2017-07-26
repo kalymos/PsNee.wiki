@@ -33,7 +33,7 @@ http://www.psxdev.net/forum/viewtopic.php?f=47&t=1262
 
 The branch AttyNee  is optimized for attiny 13A.
 
-The historical branch PsNee v6 (She is a bit buggy).
+The origin branch PsNee v6 (She is a bit buggy).
 
 These two branch is the same wiring to MultiMode. 
 
