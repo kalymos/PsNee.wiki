@@ -12,8 +12,7 @@ We know that the protection symbols only exist on the earliest sectors, and that
 So with that information, my code knows when the PSX wants to see the unlock symbols, and when it's "fake" / anti-mod.
 The chip is continously looking at that subcode bus, don't need the reset wire or any other timing hints that other modchips use. That makes it compatible and fully functional with all revisions of the PSX, not just the later ones. Also with this method, the chip knows more about the current CD. This allows it to not send unlock symbols for a music CD > The BIOS starts right into the CD player, instead of after a long delay with other modchips.
 
-For now some photos are available on 
-http://www.psxdev.net/forum/viewtopic.php?f=47&t=1262
+The photos can be found in the directory.
 
 
            PSNee psxdev                PlayStation
@@ -37,7 +36,7 @@ The origin branch PsNee v6 (She is a bit buggy).
 
 These two branch is the same wiring to MultiMode. 
 
-The photos can be found in the directory
+The photos can be found in the directory.
 
 The conversion, MultiMode pin = PsNee pin.
 
