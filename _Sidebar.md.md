@@ -1,2 +1,3 @@
 - [Home](Home)
 - [Quick installation](Quick-summary-of-compilation-and-installation)
+- [Personal recipe to make a good PSNee](Personal-recipe-to-make-a-good-PSNee)
