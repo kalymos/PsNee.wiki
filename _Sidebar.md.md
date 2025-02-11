@@ -1,3 +1,1 @@
-# 📌 Navigation rapide
-
-- [🏠 Accueil](wiki)
+- [Home](Home)
