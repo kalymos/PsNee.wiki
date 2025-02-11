@@ -1,5 +1,4 @@
 PsNee modchips should work with all versions of the PlayStation 1. They can be made using many AVR processors, including.
-
     • ATmega328/168 (Arduino Uno, Arduino Mini/Mini Pro)
     • ATmega32u4 (Arduino Leonardo, Arduino Micro/Micro Pro)
     • ATtiny25/45/85 
