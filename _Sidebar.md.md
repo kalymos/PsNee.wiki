@@ -1,3 +1,3 @@
 # 📌 Navigation rapide
 
-- [general not] (PsNee modchip wiki)
+- [🏠 Accueil](Home)
