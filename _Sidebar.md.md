@@ -1,1 +1,2 @@
 - [Home](Home)
+- [Quick summary of compilation and installation](Quick summary of compilation and installation)
