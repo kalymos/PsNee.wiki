@@ -1,5 +1,0 @@
-![ATtiny25_45_85](https://github.com/kalymos/PsNee/blob/master/images/MUC%20Arduino/ATtiny25_45_85.png)
-![Arduino Nano](https://github.com/kalymos/PsNee/blob/master/images/MUC%20Arduino/Nano.png)
-![Arduino Pro Micro](https://github.com/kalymos/PsNee/blob/master/images/MUC%20Arduino/Pro%20Micro.png)
-![Arduino micro](https://github.com/kalymos/PsNee/blob/master/images/MUC%20Arduino/micro.png)
-![Arduino pro mini.png](https://github.com/kalymos/PsNee/blob/master/images/MUC%20Arduino/pro%20mini.png)
