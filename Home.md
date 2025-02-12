@@ -14,7 +14,9 @@
 
 - [Personal recipe to make a good PSNee](Personal-recipe-to-make-a-good-PSNee)
 - [List of motherboards by console version number](List-of-motherboards-by-console-version-number)
-- [Pinout of the different MUCs](Pinout-of-the-different-MUCs)
+## Pinout MUC & Arduino
+- [Pinout ATtiny25_45_85](Pinout-ATtiny25_45_85)
+- [Pinout Arduino Nano](Pinout--Arduino-Nano)
 
 ## Motherboard diagram
 - [PU‐7 diagram](PU‐7-diagram)
