@@ -17,6 +17,9 @@
 ## Pinout MUC & Arduino
 - [Pinout ATtiny25_45_85](Pinout-ATtiny25_45_85)
 - [Pinout Arduino Nano](Pinout--Arduino-Nano)
+- [Pinout Arduino Micro](Pinout-Arduino-Micro)
+- [Pinout Arduino Pro Micro](Pinout-Arduino-Pro-Micro)
+- [Pinout Arduino Pro Mini](Pinout-Arduino-Pro-Mini)
 
 ## Motherboard diagram
 - [PU‐7 diagram](PU‐7-diagram)
