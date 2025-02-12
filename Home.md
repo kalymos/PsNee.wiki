@@ -23,8 +23,8 @@
 - [PU‐20 diagram](PU‐20-diagram)
 - [PU‐22 diagram](PU‐22-diagram)
 - [PU‐23 diagram](PU‐23-diagram)
-- [PM‐41 diagram](PU‐41-diagram)
-- [PM‐41 (2) diagram](PU‐41-(2)-diagram)
+- [PM‐41 diagram](PM‐41-diagram)
+- [PM‐41 (2) diagram](PM‐41-(2)-diagram)
 ## PsNee modchip drawbacks
 Due to the extensive coverage of different PS1 models, there is no universal compilation, compiling can sometimes be a bit tricky.
 
