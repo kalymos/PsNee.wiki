@@ -13,6 +13,7 @@
     • Soldering mode according to the diagrams.
 
 - [Personal recipe to make a good PSNee](Personal-recipe-to-make-a-good-PSNee)
+- [List of motherboards by console version number](List-of-motherboards-by-console-version-number)
 - [Pinout of the different MUCs](Pinout-of-the-different-MUCs)
 
 ## Motherboard diagram
