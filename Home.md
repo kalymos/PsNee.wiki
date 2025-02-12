@@ -14,7 +14,17 @@
 
 - [Personal recipe to make a good PSNee](Personal-recipe-to-make-a-good-PSNee)
 - [Pinout of the different MUCs](Pinout-of-the-different-MUCs)
+
+## Motherboard diagram
 - [PU‐7 diagram](PU‐7-diagram)
+- [PU‐8 diagram](PU‐8-diagram)
+- [PU‐16 diagram](PU‐16-diagram)
+- [PU‐18 diagram](PU‐18-diagram)
+- [PU‐20 diagram](PU‐20-diagram)
+- [PU‐22 diagram](PU‐22-diagram)
+- [PU‐23 diagram](PU‐23-diagram)
+- [PU‐41 diagram](PU‐41-diagram)
+- [PU‐41 (2) diagram](PU‐41-(2)-diagram)
 ## PsNee modchip drawbacks
 Due to the extensive coverage of different PS1 models, there is no universal compilation, compiling can sometimes be a bit tricky.
 
