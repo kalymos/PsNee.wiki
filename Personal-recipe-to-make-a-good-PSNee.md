@@ -5,11 +5,13 @@
 * And thin cable (awg26-30)
 
 ## Part 1:
-* Install the Arduino IDE
+Install the Arduino IDE
+
 https://docs.arduino.cc/software/ide-v2/tutorials/getting-started/ide-v2-downloading-and-installing/
 
 ## Part 2:
-* Check that everything works well by injecting for example the blink sketch from the IDE
+Check that everything works well by injecting for example the blink sketch from the IDE
+
 File -> example -> 01. Basic -> blink
 Tools -> card -> arduino AVR board -> your board intended to become the ISP gateway
 Tools -> port -> the port of your card
@@ -18,6 +20,7 @@ If as heard your card flashes you can go to the next step
 
 ## Part 3:
 Use this card to transform it into an ISP gateway
+
 https://docs.arduino.cc/built-in-examples/arduino-isp/ArduinoISP/
 Plug it in to become the PSNee, do the test again with the blink sketch by changing the program.
 Tools -> programmer -> arduino as ISP
