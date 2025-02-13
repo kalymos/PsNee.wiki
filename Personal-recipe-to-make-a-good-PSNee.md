@@ -36,8 +36,8 @@ In Arduino IDE select MUC buildchain
 Tools -> board -> PSNee -> your MUC
 
 ## Part 7:
-Not available for ATtiny25/45/85  
 Configure fuses  
+**Not available for ATtiny25/45/85**  
 Tools -> fuses -> [BIOS patch] if your board needs it, if not [NO BIOS patch]
 
 ## Part 8:
