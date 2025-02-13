@@ -5,7 +5,7 @@
 * And thin cable (awg26-30)
 
 ## Part 1:
- Install the Arduino IDE
+Install the Arduino IDE
 https://docs.arduino.cc/software/ide-v2/tutorials/getting-started/ide-v2-downloading-and-installing/
 
 ## Part 2:
