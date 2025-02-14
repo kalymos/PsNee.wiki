@@ -39,3 +39,11 @@ Variable of the different clocks allowing to do without Arduino libraries
 Interrupt Service Routine function for clock increment.  
 **ISR(CTC_TIMER_VECTOR)**  
 This interrupt function uses the register definitions in the MUC.h file, to increment the clocks, bypassing the Arduino libraries.  
+
+clock reset function.  
+**void Timer_Start()**  
+This function is used before BIOS patch and region code injections. To clear the internal clock registers, and to turn on the interrupt register for the clock function.  
+ 
+Clock stop function.  
+**void Timer_Stop()**  
+Used at the end of injection cycles, to reset clock registers, clear the internal interrupt register, and reset clock variables.  
