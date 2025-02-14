@@ -47,3 +47,23 @@ This function is used before BIOS patch and region code injections. To clear the
 Clock stop function.  
 **void Timer_Stop()**  
 Used at the end of injection cycles, to reset clock registers, clear the internal interrupt register, and reset clock variables.  
+
+**void Init()**
+
+Clear the Timer/Counter Registe.  
+Set the Output Compare Register.   
+Set the Timer/Counter Control Register A.  
+Set the Timer/Counter Control Register B.  
+This first series of operations is used to set the internal clock to 100KHz. 
+
+Initializes the external switch, for disabling the bios patch.
+
+Initializes the LED of the Arduino cards.  
+
+Allows global interrupts from an external signal.  
+
+Initializes the two pins that are used for signal input, for region injection.  
+
+
+
+
