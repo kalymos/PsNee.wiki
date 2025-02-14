@@ -1,8 +1,8 @@
 ### In this section I will try to explain as deeply as I can, the different elements of this project.  
 
-### The PSNee_V** folder contains all the essential files for the project.  
+### **The PSNee_V**** folder contains all the essential files for the project.  
 
-The PSNee_V**.ino file is the main file of the project, it contains all the basic algorithms of the project.  
+The [**PSNee_V**.ino**](PSNee_V**.ino) file is the main file of the project, it contains all the basic algorithms of the project.  
 The BIOS_patching.h file contains the algorithms specific to the BIOS patch.  
 The MUC.h file contains all the library headers, and the specific pointers for each architecture.  
 The Setting.h file contains the variables for the different compilation scenarios depending on the target PS1.  
