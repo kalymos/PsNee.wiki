@@ -38,7 +38,7 @@ v**olatile uint16_t millisec = 0;**  Clock in milliseconds
 
 Clock increment function.  
 **ISR(CTC_TIMER_VECTOR) {** MUC internal clock interrupt command.  
-** microsec += 10;** Increment of microsecond clock.  
+**microsec += 10;** Increment of microsecond clock.  
 **count_isr++;** Increment of internal clock counter.  
 **if (count_isr == 100)** If internal clock counter reaches 100.  
 **millisec++;** Increment of clock in milliseconds.  
