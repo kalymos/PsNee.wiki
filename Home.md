@@ -1,7 +1,7 @@
 ## MUC current supporters.
     • ATmega328/168 (Arduino Uno/Mini/Mini Pro)
     • ATmega32u4 (Arduino Leonardo/Micro/Micro Pro)
-    • ATtiny25/45/85 
+    • ATtiny25/45/85 (Not compatible with BIOS patch)
 
 ## A quick overview of the different steps required to create a PsNee modechip
     • Choosing your compilation options.
