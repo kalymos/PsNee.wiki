@@ -49,7 +49,7 @@ Normally your PSNee is ready to be installed in your dear console.
 ## Part 9:
 Install your PSNee in your console according to the schematics available in this guide.   
 If your console does not require a bios patch, ignore the AX AY DX RESET pins.  
-If your console requires a bios patch, for the AX AY DX pins follow the BIOS Pin diagram.  
 **The AY pin is only needed on machines SHCP-1000 SHCP-3000**  
+If your console requires a bios patch, for the AX AY DX pins follow the BIOS Pin diagram.  
 
 Now you can enjoy your delicious pancakes hot off the burner on your PS1;P
