@@ -41,7 +41,7 @@ To know your BIOS version, essential for old Japanese, the [BIOS dumper](Just-wh
 - [BIOS V4.0j -> 4.5e 32PIN](BIOS-v4.0j-‐---v4.5e-32PIN)
 
 ## PsNee modchip drawbacks
-Due to the extensive coverage of different PS1 models, there is no universal compilation, compiling can sometimes be a bit tricky.
+Due to the extensive coverage of different PS1 models, there is no universal compilation.
 
 ## PsNee modchip advantages
 The greatest strength of the PsNee modchip is the fact that it’s much more modern than PIC based modchips, and covers all PS1 models. Using AVR chips means that programming a PsNee chip is much easier, and many people may already have something like an Arduino which can be used as a PsNee modchip.  
@@ -58,4 +58,6 @@ To get around this problem I recommend buying a cheap composite to HDMI converte
 
 ## Japanese consoles and video glitch with PAL games
 Japanese consoles with specific clocks will produce bad video signal there are mods to replace the crystal with a pulse generator https://github.com/L10N37/PSXTAL for more information.  
+## Things just for curiosity  
 - [List of motherboards by console version number](List-of-motherboards-by-console-version-number)
+- [PlayStation 1 modchip history](PlayStation-1-modchip-history)
