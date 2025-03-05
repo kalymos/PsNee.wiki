@@ -18,7 +18,7 @@ Tools -> programmer -> arduinoISP
 If as heard your card flashes you can go to the next step  
 
 ## Part 3:
-Use this card to transform it into an ISP gateway  
+Use an arduino to turn it into an ISP gateway
 https://docs.arduino.cc/built-in-examples/arduino-isp/ArduinoISP/  
 Plug it in to become the PSNee, do the test again with the blink sketch by changing the program.  
 Tools -> programmer -> arduino as ISP  
