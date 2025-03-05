@@ -1,0 +1,1 @@
+Diagram for BIOS versions 1.0j and 1.1j in 32 PIN.![1.0j 1.1j 32PIN](https://github.com/kalymos/PsNee/blob/master/images/BIOS/32p%20SCPH%201000-3000-pic.png)
