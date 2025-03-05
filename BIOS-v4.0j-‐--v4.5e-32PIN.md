@@ -1,0 +1,1 @@
+Diagram for BIOS v4.0j -> v4.5e 32PIN ![BIOS v4.0j -> v4.5e 32PIN ](https://github.com/kalymos/PsNee/blob/master/images/BIOS/32p%20SCPH%207000-%3E100-pic.png)
