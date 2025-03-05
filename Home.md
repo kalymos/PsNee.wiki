@@ -12,8 +12,8 @@
     • Injecting the code into the target via ISP.
     • Soldering the mode according to the diagrams.
 
-- [Personal recipe to make a good PSNee](Personal-recipe-to-make-a-good-PSNee)
-- [List of motherboards by console version number](List-of-motherboards-by-console-version-number)
+### [Personal recipe to make a good PSNee (complete tutorial)](Personal-recipe-to-make-a-good-PSNee)
+
 ## Pinout MUC & Arduino
 - [Pinout ATtiny25_45_85](Pinout-ATtiny25_45_85)
 - [Pinout Arduino Nano](Pinout--Arduino-Nano)
@@ -33,7 +33,7 @@
 - [PM‐41 (2) diagram](PM‐41-(2)-diagram)
 
 ## BIOS diagram
-To know your BIOS version, essential for Japanese versions, the BIOS Dumper 2.6 project works very well.
+To know your BIOS version, essential for old Japanese, the [BIOS dumper](Just-what-you-need-to-know-to-know-your-BIOS-with-BIOS-Dumper-2.6.) project works very well.
 - [BIOS V1.0j V1.1j 40PIN](BIOS-V1.0j-V1.1j-40PIN)
 - [BIOS V1.0j V1.1j 32PIN](BIOS-V1.0j-V1.1j-32PIN)
 - [BIOS V2.2j 40PIN](BIOS-v2.2j-40PIN)
@@ -57,4 +57,5 @@ The problem with this is that not all TV’s accept all input signals. For examp
 To get around this problem I recommend buying a cheap composite to HDMI converter. Typically these will take the weird analog signal that may be associated with a game from another region, and convert it into a nice and standard HDMI signal that your TV will display without any problems.
 
 ## Japanese consoles and video glitch with PAL games
-Japanese consoles with specific clocks will produce bad video signal there are mods to replace the crystal with a pulse generator https://github.com/L10N37/PSXTAL for more information.
+Japanese consoles with specific clocks will produce bad video signal there are mods to replace the crystal with a pulse generator https://github.com/L10N37/PSXTAL for more information.  
+- [List of motherboards by console version number](List-of-motherboards-by-console-version-number)
