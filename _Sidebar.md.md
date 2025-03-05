@@ -19,6 +19,9 @@
 - [PM‐41 diagram](PM‐41-diagram)
 - [PM‐41 (2) diagram](PM‐41-(2)-diagram)
 ### BIOS diagram
-- [BIOS V1.0j V1.1j 40PIN](BIOS V1.0j V1.1j 40PIN)
-- [BIOS V1.0j V1.1j 32PIN](BIOS V1.0j V1.1j 32PIN)
+- [BIOS V1.0j V1.1j 40PIN](BIOS-V1.0j-V1.1j-40PIN)
+- [BIOS V1.0j V1.1j 32PIN](BIOS-V1.0j-V1.1j-32PIN)
+- [BIOS V2.2j 40PIN](BIOS-v2.2j-40PIN)
+- [BIOS V2.2j V3.0j 32PIN](BIOS-v2.2j-v3.0j-32PIN)
+- [BIOS V4.0j -> 4.5e 32PIN](BIOS-v4.0j-‐---v4.5e-32PIN)
 
