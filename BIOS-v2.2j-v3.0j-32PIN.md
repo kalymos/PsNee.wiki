@@ -1,0 +1,1 @@
+Diagram for BIOS v2.2j v3.0j 32PIN ![BIOS V2.2j 3.0j 32pin](https://github.com/kalymos/PsNee/blob/master/images/BIOS/32p%20SCPH%203500-%3E5500-pic.png)
