@@ -1,7 +1,6 @@
 - [Home](Home)
 
 - [Personal recipe to make a good PSNee](Personal-recipe-to-make-a-good-PSNee)
-- [Motherboards by console version number](List-of-motherboards-by-console-version-number)
 ### Pinout MUC & Arduino
 - [Pinout ATtiny25_45_85](Pinout-ATtiny25_45_85)
 - [Pinout Arduino Nano](Pinout--Arduino-Nano)
@@ -24,4 +23,6 @@
 - [BIOS V2.2j 40PIN](BIOS-v2.2j-40PIN)
 - [BIOS V2.2j V3.0j 32PIN](BIOS-v2.2j-v3.0j-32PIN)
 - [BIOS V4.0j -> 4.5e 32PIN](BIOS-v4.0j-‐---v4.5e-32PIN)
+
+- [Motherboards by console version number](List-of-motherboards-by-console-version-number)
 
