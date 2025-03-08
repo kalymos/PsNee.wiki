@@ -7,8 +7,8 @@
     • Choosing your compilation options.
     • Compilation.
     • Configure fuses. 
-        ◦ ATmega, H: DF, L: EE, E: DF
-        ◦ ATtiny, H: DF, L: E2, E: DF
+        ◦ ATmega, H: DF, L: EE, E: FD
+        ◦ ATtiny, H: DF, L: E2, E: FD
     • Injecting the code into the target via ISP.
     • Soldering the mode according to the diagrams.
 
