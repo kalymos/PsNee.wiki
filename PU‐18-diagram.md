@@ -6,9 +6,9 @@ This board was used with a wide range of consoles from the SCPH-5000’s, and SC
 ### About the points
 For models SCPH-xxx1, SCPH-xxx2, all the points are on the back, and you can ignore the RESET. On the other hand, the model and SCPH_xxx0, you will have to use the RESET point, and the BIOS points. All of the points are fairly easy to solder to.
 
-![BIOS 32pin SCPH 100_102_7000_9000](https://github.com/kalymos/PsNee/blob/master/images/BIOS/32pin_SCPH_100_102_7000_9000.png)
+![BIOS 32pin SCPH 100_102_7000_9000](https://github.com/kalymos/PsNee/blob/master/images/BIOS/32p%20SCPH%207000-%3E100-pic.png)
 
-![BIOS 32pin SCPH_3500_5000_5500.png](https://github.com/kalymos/PsNee/blob/master/images/BIOS/32pin_SCPH_3500_5000_5500.png)
+![BIOS 32pin SCPH_3500_5000_5500](https://github.com/kalymos/PsNee/blob/master/images/BIOS/32p%20SCPH%203500-%3E5500-pic.png)
 
 ### Installation tips
 Here are some tips I have for you when you are
