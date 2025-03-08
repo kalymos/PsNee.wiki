@@ -25,7 +25,7 @@ Tools -> programmer -> arduino as ISP
 If you succeeded, the serious stuff begins.  
 
 ## Part 4:
-Install the PSNeecore file in the arduino15/pakages/ directory  
+Install the PSNeecore file in the arduino/hardware/ directory, if it does not exist create it.
 https://support.arduino.cc/hc/en-us/articles/360018448279-Open-the-Arduino15-folder
 
 ## Part 5:
@@ -34,20 +34,15 @@ Open the sketch to Arduino, select in the PSNee.ino the MUC to become the PSNee,
 
 ## Part 6:
 In Arduino IDE select MUC buildchain  
-Tools -> board -> PSNee -> your MUC
+Tools -> board -> PSNeeCore -> your MUC
 
 ## Part 7:
-Configure fuses  
-**Not available for ATtiny25/45/85**  
-Tools -> fuses -> [BIOS patch] if your board needs it, if not [NO BIOS patch]
-
-## Part 8:
 Compile and inject the program.  
 Sketch -> verify/compile  
 Sketch -> upload using a programmer  
 Normally your PSNee is ready to be installed in your dear console.
 
-## Part 9:
+## Part 8:
 Install your PSNee in your console according to the schematics available in this Wiki.  
 To know your BIOS version use [BIOS dumper](Just-what-you-need-to-know-to-know-your-BIOS-with-BIOS-Dumper-2.6.).    
 If your console does not require a bios patch, ignore the AX AY DX RESET pins.  
