@@ -18,11 +18,14 @@ Tools -> programmer -> arduinoISP
 If as heard your card flashes you can go to the next step  
 
 ## Part 3:
-Use an arduino to turn it into an ISP gateway  
-https://docs.arduino.cc/built-in-examples/arduino-isp/ArduinoISP/  
-Connect your chip that you want to use as PSNee, redo the test with the blink sketch by changing the program.  
-Tools -> programmer -> arduino as ISP  
-If you succeeded, the serious stuff begins.  
+1. If you don't need the bios patch you can simply program via USB (COM), and skip to step 8 (personally I stopped using this method)
+  
+2. If you need a bios patch you must use the full method
+   Use an arduino to turn it into an ISP gateway  
+   https://docs.arduino.cc/built-in-examples/arduino-isp/ArduinoISP/  
+   Connect your chip that you want to use as PSNee, redo the test with the blink sketch by changing the program.  
+   Tools -> programmer -> arduino as ISP  
+   If you succeeded, the serious stuff begins.  
 
 ## Part 4:
 Install the PSNeecore file in the arduino/hardware/ directory, if it does not exist create it.
