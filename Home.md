@@ -9,7 +9,7 @@
     • Configure fuses. 
         ◦ ATmega, H: DF, L: EE, E: FD
         ◦ ATtiny, H: DF, L: E2, E: FD
-    • Injecting the code into the target via ISP.
+    • Injecting the code into the target via ISP (USB no patch bios).
     • Soldering the mode according to the diagrams.
 
 # [Personal recipe to make a good PSNee (complete tutorial)](Personal-recipe-to-make-a-good-PSNee)
