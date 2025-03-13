@@ -3,7 +3,7 @@
     • ATmega32u4 (Arduino Leonardo/Micro/Micro Pro)
     • ATtiny25/45/85 (Not compatible with BIOS patch)
 
-## A quick overview of the different steps required to create a PsNee modechip
+## The oversimplified way to do it
     • Choosing your compilation options.
     • Compilation.
     • Configure fuses. 
