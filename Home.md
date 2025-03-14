@@ -13,7 +13,7 @@
     • Soldering the mode according to the diagrams.
 
 # [Personal recipe to make a good PSNee via ISP (complete tutorial for all possibilities)](Personal-recipe-to-make-a-good-PSNee)
-[Tutorial for injections via USB, only for ATmega without biospatch!](https://github.com/kalymos/PsNee/wiki/Tutorial-for-injections-via-USB,-only-for-ATmega-without-biospatch!)
+[Tutorial for injections via USB, only for Arduino without biospatch!](https://github.com/kalymos/PsNee/wiki/Tutorial-for-injections-via-USB,-only-for-ATmega-without-biospatch!)
 
 ## Pinout MUC & Arduino
 - [Pinout ATtiny25_45_85](Pinout-ATtiny25_45_85)
