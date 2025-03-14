@@ -27,5 +27,8 @@
 - [PIN_SWITCH](https://github.com/kalymos/PsNee/wiki/PIN_SWITCH)  
 ### The rest is for curiosity  
 - [Motherboards by console version number](List-of-motherboards-by-console-version-number)  
-- [PlayStation 1 modchip history](https://github.com/kalymos/PsNee/wiki/PlayStation-1-modchip-history)
+- [PlayStation 1 modchip history](https://github.com/kalymos/PsNee/wiki/PlayStation-1-modchip-history)  
+### BIOS Dumper 2.6
+- [Just what you need to know to know your BIOS with BIOS Dumper 2.6](Just-what-you-need-to-know-to-know-your-BIOS-with-BIOS-Dumper-2.6.)
+- [Guide for using BIOS dumper](Guide-for-using-BIOS-dumper)
 
