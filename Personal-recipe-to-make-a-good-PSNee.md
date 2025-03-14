@@ -35,7 +35,7 @@ Install the PSNeecore file in the arduino/hardware/ directory, if it does not ex
 Open the PSNee sketch on Arduino, select the PSNee.ino file, and choose your target console in the first section, "Select your console," by uncommenting the appropriate line.  
 //#define SCPH_xxxx -> #define SCPH_xxxx, for example.  
 Then in the second section "Select your chip" choose the MUC which will become your modechip.  
-//#define ATmega328_168 -> #define ATmega328_168 for example. 
+//#define ATmega328_168 -> #define ATmega328_168, for example. 
 
 To find out your BIOS version, use [BIOS dumper](Just-what-you-need-to-know-to-know-your-BIOS-with-BIOS-Dumper-2.6.).
 
