@@ -12,7 +12,7 @@ https://docs.arduino.cc/software/ide-v2/tutorials/getting-started/ide-v2-downloa
 ## Part 2:
 Check that everything works well by injecting for example the blink sketch from the IDE  
 File -> example -> 01. Basic -> blink  
-1. If you don't need the bios patch you can simply program via USB (COM), and skip to step 8 (personally I stopped using this method) 
+1. If you don't need the bios patch you can simply program via USB (COM), and skip to step 5 (personally I stopped using this method) 
 2. If you need a bios patch you must use the full method  
 
 Tools -> card -> arduino AVR board -> your board intended to become the ISP gateway  
@@ -33,7 +33,8 @@ https://support.arduino.cc/hc/en-us/articles/360018448279-Open-the-Arduino15-fol
 
 ## Part 5:
 ### Selecting options in the sketch.  
-Open the sketch to Arduino, select in the PSNee.ino the MUC to become the PSNee, choose the target SCPH-xxxx.
+Open the PSNee sketch on Arduino, select in the PSNee.ino the MUC which will become the modchip, and choose the target SCPH-xxxx.
+To know your BIOS version use [BIOS dumper](Just-what-you-need-to-know-to-know-your-BIOS-with-BIOS-Dumper-2.6.).   
 
 ## Part 6:
 In Arduino IDE select MUC buildchain  
@@ -42,12 +43,15 @@ Tools -> board -> PSNeeCore -> your MUC
 ## Part 7:
 Compile and inject the program.  
 Sketch -> verify/compile  
-Sketch -> upload using a programmer  
+1. For USB injection  
+  Sketch -> upload
+2. For ISP injection  
+  Sketch -> upload using a programmer  
+
 Normally your PSNee is ready to be installed in your dear console.
 
 ## Part 8:
-Install your PSNee in your console according to the schematics available in this Wiki.  
-To know your BIOS version use [BIOS dumper](Just-what-you-need-to-know-to-know-your-BIOS-with-BIOS-Dumper-2.6.).    
+Install your PSNee in your console according to the schematics available in this Wiki.   
 If your console does not require a bios patch, ignore the AX AY DX RESET pins.  
 If your console requires a bios patch, for the AX AY DX pins follow the BIOS Pin diagram.  
 **AY pin is only needed on machines with bios V1.0j V1.1j**  
