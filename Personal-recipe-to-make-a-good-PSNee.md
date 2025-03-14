@@ -28,12 +28,12 @@ Tools -> programmer -> arduino as ISP
 If you succeeded, the serious stuff begins.  
 
 ## Part 4:
-Install the PSNeecore file in the arduino/hardware/ directory, if it does not exist create it.
+Install the PSNeecore file in the arduino/hardware/ directory, if it does not exist create it.  
 https://support.arduino.cc/hc/en-us/articles/360018448279-Open-the-Arduino15-folder
 
 ## Part 5:
 ### Selecting options in the sketch.  
-Open the PSNee sketch on Arduino, select in the PSNee.ino the MUC which will become the modchip, and choose the target SCPH-xxxx.
+Open the PSNee sketch on Arduino, select in the PSNee.ino the MUC which will become the modchip, and choose the target SCPH-xxxx.  
 To know your BIOS version use [BIOS dumper](Just-what-you-need-to-know-to-know-your-BIOS-with-BIOS-Dumper-2.6.).   
 
 ## Part 6:
