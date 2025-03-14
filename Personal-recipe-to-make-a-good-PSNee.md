@@ -11,20 +11,22 @@ https://docs.arduino.cc/software/ide-v2/tutorials/getting-started/ide-v2-downloa
 
 ## Part 2:
 Check that everything works well by injecting for example the blink sketch from the IDE  
-File -> example -> 01. Basic -> blink  
+* File -> example -> 01. Basic -> blink  
 1. If you don't need the bios patch you can simply program via USB (COM), skip to step 5 (personally I stopped using this method) 
 2. If you need a bios patch you must use the full method  
 
-Tools -> card -> arduino AVR board -> your board intended to become the ISP gateway  
-Tools -> port -> the port of your card  
-Tools -> programmer -> arduinoISP  
+* Tools -> card -> arduino AVR board -> your board intended to become the ISP gateway  
+* Tools -> port -> the port of your card  
+* Tools -> programmer -> arduinoISP  
+
 If as heard your card flashes you can go to the next step  
 
 ## Part 3:
 Use an arduino to turn it into an ISP gateway  
 https://docs.arduino.cc/built-in-examples/arduino-isp/ArduinoISP/  
 Connect your chip that you want to use as PSNee, redo the test with the blink sketch by changing the program.  
-Tools -> programmer -> arduino as ISP  
+* Tools -> programmer -> arduino as ISP  
+
 If you succeeded, the serious stuff begins.  
 
 ## Part 4:
@@ -33,28 +35,31 @@ Install the PSNeecore file in the arduino/hardware/ directory, if it does not ex
 ## Part 5:  
 ### Selecting options in the sketch.  
 Open the PSNee sketch on Arduino, select the PSNee.ino file, and choose your target console in the first section, "Select your console," by uncommenting the appropriate line.  
-//#define SCPH_xxxx -> #define SCPH_xxxx, for example.  
+* //#define SCPH_xxxx -> #define SCPH_xxxx, for example.
+  
 Then in the second section "Select your chip" choose the MUC which will become your modechip.  
-//#define ATmega328_168 -> #define ATmega328_168, for example. 
+* //#define ATmega328_168 -> #define ATmega328_168, for example. 
 
 To find out your BIOS version, use [BIOS dumper](Just-what-you-need-to-know-to-know-your-BIOS-with-BIOS-Dumper-2.6.).
 
 ## Part 6:
 In Arduino IDE select MUC buildchain  
 1. via USB  
-  Tools -> Board -> Arduino AVR Board -> your board  
-  Tools -> Processore -> your varient
+* Tools -> Board -> Arduino AVR Board -> your board  
+* Tools -> Processore -> your varient
 2. via ISP  
-  Tools -> Board -> PSNeeCore -> your MUC  
-  Tools -> Varient -> your varient  
+* Tools -> Board -> PSNeeCore -> your MUC  
+* Tools -> Varient -> your varient  
 
 ## Part 7:
 Compile and inject the program.  
-Sketch -> verify/compile  
+* Sketch -> verify/compile  
+
 1. For USB injection  
-  Sketch -> upload
+* Sketch -> upload
+
 2. For ISP injection  
-  Sketch -> upload using a programmer  
+* Sketch -> upload using a programmer  
 
 Normally your PSNee is ready to be installed in your dear console.
 
