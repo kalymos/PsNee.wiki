@@ -29,12 +29,15 @@ If you succeeded, the serious stuff begins.
 
 ## Part 4:
 Install the PSNeecore file in the arduino/hardware/ directory, if it does not exist create it.  
-https://support.arduino.cc/hc/en-us/articles/360018448279-Open-the-Arduino15-folder
 
-## Part 5:
+## Part 5:  
 ### Selecting options in the sketch.  
-Open the PSNee sketch on Arduino, select in the PSNee.ino the MUC which will become the modchip, and choose the target SCPH-xxxx.  
-To know your BIOS version use [BIOS dumper](Just-what-you-need-to-know-to-know-your-BIOS-with-BIOS-Dumper-2.6.).   
+Open the PSNee sketch on Arduino, select the PSNee.ino file, and choose your target console in the first section, "Select your console," by uncommenting the appropriate line.  
+//#define SCPH_xxxx -> #define SCPH_xxxx, for example.  
+Then in the second section "Select your chip" choose the MUC which will become your modechip.  
+//#define ATmega328_168 -> #define ATmega328_168 for example. 
+
+To find out your BIOS version, use [BIOS dumper](Just-what-you-need-to-know-to-know-your-BIOS-with-BIOS-Dumper-2.6.).
 
 ## Part 6:
 In Arduino IDE select MUC buildchain  
