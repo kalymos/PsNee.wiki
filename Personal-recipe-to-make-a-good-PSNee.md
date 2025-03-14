@@ -37,7 +37,7 @@ https://docs.arduino.cc/built-in-examples/arduino-isp/ArduinoISP/
 Redo the blink test by changing the settings to check if the ISP gateway is ok.   
 * File -> example -> 01. Basic -> blink   
 * Tools -> Board -> PSNeeCore -> your MCU for the modchip  
-* Tools -> Varient -> your MUC varient for the modchip     
+* Tools -> Varient -> your MCU varient for the modchip     
 * Tools -> port -> the port of ISP gateway
 * Tools -> programmer -> Arduino as ISP
 * Sketch -> upload using a programmer  
