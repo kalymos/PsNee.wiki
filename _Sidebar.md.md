@@ -25,6 +25,7 @@
 ### Other diagrams  
 - [PIN_LED](https://github.com/kalymos/PsNee/wiki/PIN_LED)  
 - [PIN_SWITCH](https://github.com/kalymos/PsNee/wiki/PIN_SWITCH)  
+- [ISP gateway](https://github.com/kalymos/PsNee/wiki/ISP-gateway)  
 ### BIOS Dumper 2.6
 - [Just what you need to know to know your BIOS with BIOS Dumper 2.6](Just-what-you-need-to-know-to-know-your-BIOS-with-BIOS-Dumper-2.6.)
 - [Guide for using BIOS dumper](Guide-for-using-BIOS-dumper)
