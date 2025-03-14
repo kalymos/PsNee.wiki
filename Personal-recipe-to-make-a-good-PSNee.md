@@ -13,7 +13,7 @@ https://docs.arduino.cc/software/ide-v2/tutorials/getting-started/ide-v2-downloa
 Check that everything works well by injecting for example the blink sketch from the IDE  
 * File -> example -> 01. Basic -> blink  
 1. If you don't need the bios patch you can simply program via USB (COM), skip to step 5 (personally I stopped using this method) 
-2. If you need a bios patch you must use the full method  
+2. If you need a bios patch, or if you use ATtiny, you must use the full method  
 
 * Tools -> card -> arduino AVR board -> your board intended to become the ISP gateway  
 * Tools -> port -> the port of your card  
