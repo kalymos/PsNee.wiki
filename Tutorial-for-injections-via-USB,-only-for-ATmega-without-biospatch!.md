@@ -1,4 +1,4 @@
-# Important reminder this method only works if your target for the modchip is an ATmega, and you don't need the biopatch!
+# Important reminder this method only works if your target for the modchip is an Arduino, and you don't need the biopatch!
 ## List of equipment
 * Two Arduino cards (for example a nano, and a Nano Pro).
 * A soldering iron (the tTS_100 found in all Chinese stores is a good compromise)
