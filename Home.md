@@ -1,7 +1,7 @@
-## MUC current supporters.
+## MCU currently supported.
     • ATmega328/168 (Arduino Uno/Mini/Mini Pro)
     • ATmega32u4 (Arduino Leonardo/Micro/Micro Pro)
-    • ATtiny25/45/85 (Not compatible with BIOS patch)
+    • ATtiny25/45/85 (Not compatible with the biospatch)
 
 ## The oversimplified way to do it
     • Choosing your compilation options.
@@ -19,7 +19,7 @@
 # [Personal recipe to make a good PSNee via ISP (complete tutorial for all possibilities)](Personal-recipe-to-make-a-good-PSNee)
 [Tutorial for injections via USB, only for Arduino without biospatch!](https://github.com/kalymos/PsNee/wiki/Tutorial-for-injections-via-USB,-only-for-ATmega-without-biospatch!)
 
-## Pinout MUC & Arduino
+## Pinout MCU & Arduino
 - [Pinout ATtiny25_45_85](Pinout-ATtiny25_45_85)
 - [Pinout Arduino Nano](Pinout--Arduino-Nano)
 - [Pinout Arduino Micro](Pinout-Arduino-Micro)
