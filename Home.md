@@ -10,7 +10,11 @@
         ◦ ATmega, H: DF, L: EE, E: FD
         ◦ ATtiny, H: DF, L: E2, E: FD
     • Injecting the code into the target.
-    • Soldering the mode according to the diagrams.
+    • Soldering the modchip according to the diagrams.
+
+## Find out if my console needs a biopatch
+- When a biopatch is needed: All Japanese consoles, and the European SCPH-102 console (PS One)   
+- Those that don't need the biospatch: All American, all fat European, "and all SCPH-xxx3"  
 
 # [Personal recipe to make a good PSNee via ISP (complete tutorial for all possibilities)](Personal-recipe-to-make-a-good-PSNee)
 [Tutorial for injections via USB, only for Arduino without biospatch!](https://github.com/kalymos/PsNee/wiki/Tutorial-for-injections-via-USB,-only-for-ATmega-without-biospatch!)
