@@ -1,5 +1,5 @@
 ## [Home](Home)
-## [[Personal recipe to make a good PSNee via ISP (complete tutorial for all possibilities)](https://github.com/kalymos/PsNee/wiki/Personal-recipe-to-make-a-good-PSNee)](Personal-recipe-to-make-a-good-PSNee)
+## [Personal recipe to make a good PSNee via ISP (complete tutorial for all possibilities)](Personal-recipe-to-make-a-good-PSNee)
 ### [Tutorial for injections via USB, only for ATmega without BIOS patch!](https://github.com/kalymos/PsNee/wiki/Tutorial-for-injections-via-USB,-only-for-ATmega-without-biospatch!)
 ### Pinout MUC & Arduino
 - [Pinout ATtiny25_45_85](Pinout-ATtiny25_45_85)
