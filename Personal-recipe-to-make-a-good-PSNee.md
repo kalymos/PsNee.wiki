@@ -31,6 +31,10 @@ https://docs.arduino.cc/built-in-examples/arduino-isp/ArduinoISP/
 
 ## Part 3:
 ### Install the PSNeeCore file in the arduino/hardware/ directory, if it does not exist create it.  
+- Windows: C:\Users\{username}\Documents\Arduino  
+- macOS: /Users/{username}/Documents/Arduino  
+- Linux: /home/{username}/Arduino  
+
 
 ## Part 4:
 ### Connect your Arduino board or the MCU you want to use as a modchip to your ISP gateway following the [schematics](https://github.com/kalymos/PsNee/wiki/ISP-gateway).   
