@@ -16,8 +16,12 @@
 - When a BIOS patch is needed: All Japanese consoles, and the European SCPH-102 console (PS One).  
 - Consoles that don't need the BIOS patch: All American consoles, all fat European consoles, and all SCPH-xxx3 models.
 
+## You are required to use ISP injection in the following cases
+- When using ATtiny chips.
+- If your console requires a BIOS patch.
+
 # [Personal recipe to make a good PSNee via ISP (complete tutorial for all possibilities)](Personal-recipe-to-make-a-good-PSNee)
-[Tutorial for injections via USB, only for Arduino without BIOS patch!](https://github.com/kalymos/PsNee/wiki/Tutorial-for-injections-via-USB,-only-for-ATmega-without-biospatch!)
+## [Tutorial for injections via USB, only for Arduino without BIOS patch!](https://github.com/kalymos/PsNee/wiki/Tutorial-for-injections-via-USB,-only-for-ATmega-without-biospatch!)
 
 ## Pinout MCU & Arduino
 - [Pinout ATtiny25/45/85](Pinout-ATtiny25_45_85)
