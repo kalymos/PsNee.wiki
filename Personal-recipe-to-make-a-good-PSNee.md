@@ -21,6 +21,7 @@ Check that everything works properly by uploading the Blink sketch:
 * File -> example -> 01. Basic -> blink   
 * Connect the board you want to turn into an ISP gateway to USB
 * Tools -> port -> the port of your card  
+* Tools -> programmer -> Your card's programmer
 * Sketch -> upload
 
 Convert an Arduino into an ISP Gateway
