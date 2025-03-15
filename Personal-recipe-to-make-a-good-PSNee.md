@@ -1,6 +1,6 @@
 # This method allows you to cover all the possibilities offered by PSNee
 ## List of equipment
-* Arduino board (e.g., Nano or Uno) to act as the ISP gateway
+* Arduino board (e.g., Nano or Uno) to act as the ISP programmer
 * Your target device to become the modchip (e.g., Nano Pro, ATtiny)
 * A soldering iron (the TS_100, found in most Chinese stores, is a good compromise)
 * A little soldering wire
@@ -12,8 +12,8 @@
 https://docs.arduino.cc/software/ide-v2/tutorials/getting-started/ide-v2-downloading-and-installing/
 
 ## Part 2:
-### Prepare the Arduino board to transform it into an ISP gateway
-In the Arduino IDE, select the MCU build chain for the ISP gateway:  
+### Prepare the Arduino board to transform it into an ISP programmer
+In the Arduino IDE, select the MCU build chain for the ISP programmer:  
 * Tools -> Board -> Arduino AVR Board -> your board  
 * Tools -> Processore -> your varient  
 
@@ -38,14 +38,16 @@ https://docs.arduino.cc/built-in-examples/arduino-isp/ArduinoISP/
 
 
 ## Part 4:
-### Connect your Arduino board or the MCU you want to use as a modchip to your ISP gateway following the [schematics](https://github.com/kalymos/PsNee/wiki/ISP-gateway).   
-Verify the ISP gateway by running the Blink test again   
+### Connect your Arduino board or the MCU you want to use as a modchip, to your ISP programmer that you just created, following the [schematics](https://github.com/kalymos/PsNee/wiki/ISP-gateway).   
+Check if your iSP programmer can correctly inject the code into your target, by running the Blink test again   
 * File -> example -> 01. Basic -> blink   
 * Tools -> Board -> PSNeeCore -> your MCU for the modchip  
 * Tools -> Processor -> your MCU varient for the modchip     
 * Tools -> port -> the port of ISP gateway
 * Tools -> programmer -> Arduino as ISP
 * Sketch -> upload using a programmer  
+
+Normally your target should flash  
 
 For ATtiny, and ATmega32U4 you can use this [diagram](https://github.com/kalymos/PsNee/wiki/PIN_LED), and modify the Blink sketch accordingly 
 - ATtiny LED_BUILTIN -> PIN 3
