@@ -19,6 +19,7 @@ https://docs.arduino.cc/software/ide-v2/tutorials/getting-started/ide-v2-downloa
 * File -> example -> 01. Basic -> blink  
 * Connect your board
 * Tools -> port -> _select your board’s port _ 
+* Tools -> programmer -> Your card's programmer
 * Sketch -> upload
 
 ## Part 4:  
