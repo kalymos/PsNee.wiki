@@ -47,8 +47,9 @@ Verify the ISP gateway by running the Blink test again
 * Tools -> programmer -> Arduino as ISP
 * Sketch -> upload using a programmer  
 
-For ATtiny, you can use this [diagram](https://github.com/kalymos/PsNee/wiki/PIN_LED), and modify the Blink sketch accordingly 
- -LED_BUILTIN -> PIN 3
+For ATtiny, and ATmega32U4 you can use this [diagram](https://github.com/kalymos/PsNee/wiki/PIN_LED), and modify the Blink sketch accordingly 
+- ATtiny LED_BUILTIN -> PIN 3
+- ATmega32U4 LED_BUILTIN -> PIN 10
 
 ## Part 5:  
 ### Selecting options in the sketch.  
