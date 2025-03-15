@@ -20,7 +20,11 @@ https://docs.arduino.cc/software/ide-v2/tutorials/getting-started/ide-v2-downloa
 * Connect your board
 * Tools -> port -> _select your board’s port _ 
 * Tools -> programmer -> Your card's programmer
-* Sketch -> upload
+* Sketch -> upload  
+
+For ATmega32U4 you can use this [diagram](https://github.com/kalymos/PsNee/wiki/PIN_LED), and modify the Blink sketch accordingly
+
+* LED_BUILTIN -> PIN 10
 
 ## Part 4:  
 ### Open the sketch and configure the options. 
