@@ -49,7 +49,7 @@ Check if your iSP programmer can correctly inject the code into your target, by 
 
 Normally your target should flash  
 
-For ATtiny, and ATmega32U4 you can use this [diagram](https://github.com/kalymos/PsNee/wiki/PIN_LED), and modify the Blink sketch accordingly 
+For ATtiny, and ATmega32U4 you can use this [diagram](https://github.com/kalymos/PsNee/wiki/PIN_LED), and modify the Blink sketch accordingly (Unlike normal Arduinos, these platforms do not have LED_BUILTIN and you have to add one) 
 - ATtiny LED_BUILTIN -> PIN 3
 - ATmega32U4 LED_BUILTIN -> PIN 10
 
