@@ -12,8 +12,7 @@
 https://docs.arduino.cc/software/ide-v2/tutorials/getting-started/ide-v2-downloading-and-installing/
 
 ## Part 2:
-### Prepare the Arduino board to transform it into an ISP programmer
-In the Arduino IDE, select the MCU build chain for the ISP programmer an Check that everything works properly by uploading the Blink sketch: 
+### In the Arduino IDE, select the MCU build chai an Check that everything works properly by injecting the Blink sketch:  
 * Connect your board
 * File -> example -> 01. Basic -> blink  
 * Tools -> Board -> Arduino AVR Board -> _your board_  
@@ -27,13 +26,14 @@ For ATmega32U4 and ATtiny you can use this [diagram](https://github.com/kalymos/
 * ATmega32U4 LED_BUILTIN -> PIN 10  
 * ATtiny     LED_BUILTIN -> PIN 3  
 
-Convert an Arduino into an ISP Gateway
-* File -> example -> 11. ArduinoISP -> ArduinoISP
+## Part 3:
+###Convert an Arduino into an ISP programmer
+* File -> example -> 11.ArduinoISP -> ArduinoISP
 * Sketch -> upload  
 
 https://docs.arduino.cc/built-in-examples/arduino-isp/ArduinoISP/  
 
-## Part 3:
+## Part 4:
 ### Install the PSNeeCore file in the arduino/hardware/ directory, if it does not exist create it.  
 - Windows: C:\Users\{username}\Documents\Arduino  
 - macOS: /Users/{username}/Documents/Arduino  
@@ -44,9 +44,9 @@ https://docs.arduino.cc/built-in-examples/arduino-isp/ArduinoISP/
 ### Connect your Arduino board or the MCU you want to use as a modchip, to your ISP programmer that you just created, following the [schematics](https://github.com/kalymos/PsNee/wiki/ISP-gateway).   
 Check if your iSP programmer can correctly inject the code into your target, by running the Blink test again   
 * File -> example -> 01. Basic -> blink   
-* Tools -> Board -> PSNeeCore -> your MCU for the modchip  
-* Tools -> Processor -> your MCU varient for the modchip     
-* Tools -> port -> the port of ISP gateway
+* Tools -> Board -> PSNeeCore -> _your MCU for the modchip_  
+* Tools -> Processor -> _your MCU varient for the modchip_     
+* Tools -> port -> the port of _ISP programmer_
 * Tools -> programmer -> Arduino as ISP
 * Sketch -> upload using a programmer  
 
