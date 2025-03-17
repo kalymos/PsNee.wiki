@@ -23,13 +23,12 @@ https://docs.arduino.cc/software/ide-v2/tutorials/getting-started/ide-v2-downloa
 
 ![](https://github.com/kalymos/PsNee/blob/master/images/tuto/blink-USB.gif)
 
-For ATmega32U4 and ATtiny you can use this [diagram](https://github.com/kalymos/PsNee/wiki/PIN_LED), and modify the Blink sketch accordingly
+For ATmega32U4 you can use this [diagram](https://github.com/kalymos/PsNee/wiki/PIN_LED), and modify the Blink sketch accordingly (Unlike normal Arduinos, these platforms do not have LED_BUILTIN and you have to add one) 
 
 * ATmega32U4 LED_BUILTIN -> PIN 10  
-* ATtiny     LED_BUILTIN -> PIN 3  
 
 ## Part 3:
-###Convert an Arduino into an ISP programmer
+### Convert an Arduino into an ISP programmer
 * File -> example -> 11.ArduinoISP -> ArduinoISP
 * Sketch -> upload  
 
