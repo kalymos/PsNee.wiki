@@ -53,7 +53,7 @@ Check if your iSP programmer can correctly inject the code into your target, by 
 * Sketch -> upload using a programmer  
 
 Normally your target should flash  
-
+![blink-ISP](https://github.com/kalymos/PsNee/blob/master/images/tuto/blink-ISP.gif)
 For ATtiny, and ATmega32U4 you can use this [diagram](https://github.com/kalymos/PsNee/wiki/PIN_LED), and modify the Blink sketch accordingly (Unlike normal Arduinos, these platforms do not have LED_BUILTIN and you have to add one) 
 - ATtiny LED_BUILTIN -> PIN 3
 - ATmega32U4 LED_BUILTIN -> PIN 10
@@ -63,7 +63,7 @@ For ATtiny, and ATmega32U4 you can use this [diagram](https://github.com/kalymos
 - Open the PSNee sketch on Arduino.
 - select the PSNee.ino file.
 Choose your target console in the first section, "Select your console," by uncommenting the appropriate line.  
-* //#define SCPH_xxxx -> #define SCPH_xxxx, for example.
+* //#define SCPH_102 -> #define SCPH_102, for example.
   
 In the second section, "Select your chip," choose the MCU that will become your modchip:
 * //#define ATmega328_168 -> #define ATmega328_168, for example. 
@@ -82,4 +82,6 @@ If your console does not require a BIOS patch, ignore the AX, AY, DX, and RESET 
 If If your console requires a BIOS patch, follow the BIOS pin diagram for the AX, AY, and DX pins.  
 **AY pin is only needed on machines with BIOS V1.0j or V1.1j.**  
 
+LED activities during boot with BIOS patch:  
+![boot-BIOS](https://github.com/kalymos/PsNee/blob/master/images/tuto/boot-BIOS.gif)  
 Now you can enjoy your delicious pancakes hot off the burner on your PS1;P
