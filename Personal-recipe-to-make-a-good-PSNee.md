@@ -21,7 +21,7 @@ https://docs.arduino.cc/software/ide-v2/tutorials/getting-started/ide-v2-downloa
 * Tools -> programmer -> _Your card's programmer_  
 * Sketch -> upload  
 
-![](https://github.com/kalymos/PsNee/blob/master/images/tuto/blink-USB.gif)
+![](https://github.com/kalymos/PsNee/blob/master/images/tuto/blink-USB.gif)  
 
 For ATmega32U4 you can use this [diagram](https://github.com/kalymos/PsNee/wiki/PIN_LED), and modify the Blink sketch accordingly (Unlike normal Arduinos, these platforms do not have LED_BUILTIN and you have to add one) 
 
@@ -53,7 +53,7 @@ Check if your iSP programmer can correctly inject the code into your target, by 
 * Sketch -> upload using a programmer  
 
 Normally your target should flash  
-![blink-ISP](https://github.com/kalymos/PsNee/blob/master/images/tuto/blink-ISP.gif)
+![blink-ISP](https://github.com/kalymos/PsNee/blob/master/images/tuto/blink-ISP.gif)  
 For ATtiny, and ATmega32U4 you can use this [diagram](https://github.com/kalymos/PsNee/wiki/PIN_LED), and modify the Blink sketch accordingly (Unlike normal Arduinos, these platforms do not have LED_BUILTIN and you have to add one) 
 - ATtiny LED_BUILTIN -> PIN 3
 - ATmega32U4 LED_BUILTIN -> PIN 10
