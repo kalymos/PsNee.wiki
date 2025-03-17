@@ -15,9 +15,9 @@ https://docs.arduino.cc/software/ide-v2/tutorials/getting-started/ide-v2-downloa
 ### In the Arduino IDE, select the MCU build chai for you ISP programmer, an check that everything works properly by injecting the Blink sketch:  
 * Connect your board
 * File -> example -> 01. Basic -> blink  
-* Tools -> Board -> Arduino AVR Board -> _your board_  
-* Tools -> port -> _select your board’s port_   
-* Tools -> Processore -> _your varient_  
+* Tools -> Board -> Arduino AVR Board -> _your board (programmer)_  
+* Tools -> port -> _select your board’s port (programmer)_   
+* Tools -> Processore -> _your varient (programmer)_  
 * Tools -> programmer -> _Your card's programmer_  
 * Sketch -> upload  
 
