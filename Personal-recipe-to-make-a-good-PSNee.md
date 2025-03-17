@@ -21,6 +21,8 @@ https://docs.arduino.cc/software/ide-v2/tutorials/getting-started/ide-v2-downloa
 * Tools -> programmer -> _Your card's programmer_  
 * Sketch -> upload  
 
+![](https://github.com/kalymos/PsNee/blob/master/images/tuto/blink-USB.gif)
+
 For ATmega32U4 and ATtiny you can use this [diagram](https://github.com/kalymos/PsNee/wiki/PIN_LED), and modify the Blink sketch accordingly
 
 * ATmega32U4 LED_BUILTIN -> PIN 10  
