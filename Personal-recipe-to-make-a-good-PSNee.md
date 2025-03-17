@@ -46,8 +46,8 @@ https://docs.arduino.cc/built-in-examples/arduino-isp/ArduinoISP/
 ![Arduino_ISP_wires](https://github.com/kalymos/PsNee/blob/master/images/schemat/Arduino_ISP_wires.jpg)  
 Check if your iSP programmer can correctly inject the code into your target, by running the Blink test again   
 * File -> example -> 01. Basic -> blink   
-* Tools -> Board -> PSNeeCore -> _your MCU for the modchip_  
-* Tools -> Processor -> _your MCU varient for the modchip_     
+* Tools -> Board -> PSNeeCore -> _your MCU for the modchip (target)_  
+* Tools -> Processor -> _your MCU varient for the modchip (target)_     
 * Tools -> port -> the port of _ISP programmer_
 * Tools -> programmer -> Arduino as ISP
 * Sketch -> upload using a programmer  
