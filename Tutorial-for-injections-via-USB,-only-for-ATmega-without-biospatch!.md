@@ -19,6 +19,9 @@ https://docs.arduino.cc/software/ide-v2/tutorials/getting-started/ide-v2-downloa
 * Tools -> programmer -> _Your card's programmer_  
 * Sketch -> upload  
 
+Arduino with blink sketches  
+![Arduino with blink sketches](https://github.com/kalymos/PsNee/blob/master/images/tuto/blink-USB.gif)
+
 For ATmega32U4 and ATtiny you can use this [diagram](https://github.com/kalymos/PsNee/wiki/PIN_LED), and modify the Blink sketch accordingly
 
 * ATmega32U4 LED_BUILTIN -> PIN 10  
@@ -42,4 +45,7 @@ Your PSNee should now be ready to install in your PlayStation.
 
 ## Part 6:
 Follow the schematics available in the Wiki to install your PSNee in your console.  
-You don't need to make the connections AX AY DX RESET.
+You don't need to make the connections AX AY DX RESET.  
+
+LED activities during boot without BIOS patch:  
+![](https://github.com/kalymos/PsNee/blob/master/images/tuto/boot-no-BIOS.gif)
