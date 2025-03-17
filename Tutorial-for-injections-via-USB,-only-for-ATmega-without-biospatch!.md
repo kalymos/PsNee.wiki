@@ -10,33 +10,31 @@
 https://docs.arduino.cc/software/ide-v2/tutorials/getting-started/ide-v2-downloading-and-installing/
 
 ## Part 2:
-### Select the MCU Build Chain in Arduino IDE
-* Tools -> Board -> Arduino AVR Board -> _your board_  
-* Tools -> Processore -> _your varient_
-
-## Part 3:
-### Check that everything works properly by injecting the Blink sketch 
-* File -> example -> 01. Basic -> blink  
+### In the Arduino IDE, select the MCU build chai an Check that everything works properly by injecting the Blink sketch:  
 * Connect your board
-* Tools -> port -> _select your board’s port _ 
-* Tools -> programmer -> Your card's programmer
+* File -> example -> 01. Basic -> blink  
+* Tools -> Board -> Arduino AVR Board -> _your board_  
+* Tools -> port -> _select your board’s port_   
+* Tools -> Processore -> _your varient_  
+* Tools -> programmer -> _Your card's programmer_  
 * Sketch -> upload  
 
-For ATmega32U4 you can use this [diagram](https://github.com/kalymos/PsNee/wiki/PIN_LED), and modify the Blink sketch accordingly
+For ATmega32U4 and ATtiny you can use this [diagram](https://github.com/kalymos/PsNee/wiki/PIN_LED), and modify the Blink sketch accordingly
 
-* LED_BUILTIN -> PIN 10
+* ATmega32U4 LED_BUILTIN -> PIN 10  
+* ATtiny     LED_BUILTIN -> PIN 3  
 
-## Part 4:  
+## Part 3:  
 ### Open the sketch and configure the options. 
-* Open the PSNee sketch in the Arduino IDE.
-* select the PSNee.ino file.
-* Choose your target console in the first section, "Select your console," by uncommenting the appropriate line:  
-* //#define SCPH_xxxx -> #define SCPH_xxxx, for example.
+* Open the PSNee.ino sketch in the Arduino IDE.  
+
+Choose your target console in the first section, "Select your console," by uncommenting the appropriate line:  
+* //#define SCPH_xxxx -> #define SCPH_xxxx, for example.  
   
 Then in the second section "Select your chip" choose the MUC which will become your modechip.  
 * //#define ATmega328_168 -> #define ATmega328_168, for example. 
 
-## Part 5:
+## Part 4:
 ### Compile and inject the program.  
 * Sketch -> upload
 
