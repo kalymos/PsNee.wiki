@@ -42,7 +42,8 @@ https://docs.arduino.cc/built-in-examples/arduino-isp/ArduinoISP/
 
 
 ## Part 4:
-### Connect your Arduino board or the MCU you want to use as a modchip, to your ISP programmer that you just created, following the [schematics](https://github.com/kalymos/PsNee/wiki/ISP-gateway).   
+### Connect your Arduino board or the MCU you want to use as a modchip, to your ISP programmer that you just created, following the schematics.   
+![Arduino_ISP_wires](https://github.com/kalymos/PsNee/blob/master/images/schemat/Arduino_ISP_wires.jpg)  
 Check if your iSP programmer can correctly inject the code into your target, by running the Blink test again   
 * File -> example -> 01. Basic -> blink   
 * Tools -> Board -> PSNeeCore -> _your MCU for the modchip_  
