@@ -13,16 +13,19 @@ https://docs.arduino.cc/software/ide-v2/tutorials/getting-started/ide-v2-downloa
 
 ## Part 2:
 ### Prepare the Arduino board to transform it into an ISP programmer
-In the Arduino IDE, select the MCU build chain for the ISP programmer:  
-* Tools -> Board -> Arduino AVR Board -> your board  
-* Tools -> Processore -> your varient  
+In the Arduino IDE, select the MCU build chain for the ISP programmer an Check that everything works properly by uploading the Blink sketch: 
+* Connect your board
+* File -> example -> 01. Basic -> blink  
+* Tools -> Board -> Arduino AVR Board -> _your board_  
+* Tools -> port -> _select your board’s port_   
+* Tools -> Processore -> _your varient_  
+* Tools -> programmer -> _Your card's programmer_  
+* Sketch -> upload  
 
-Check that everything works properly by uploading the Blink sketch:
-* File -> example -> 01. Basic -> blink   
-* Connect the board you want to turn into an ISP gateway to USB
-* Tools -> port -> the port of your card  
-* Tools -> programmer -> Your card's programmer
-* Sketch -> upload
+For ATmega32U4 and ATtiny you can use this [diagram](https://github.com/kalymos/PsNee/wiki/PIN_LED), and modify the Blink sketch accordingly
+
+* ATmega32U4 LED_BUILTIN -> PIN 10  
+* ATtiny     LED_BUILTIN -> PIN 3  
 
 Convert an Arduino into an ISP Gateway
 * File -> example -> 11. ArduinoISP -> ArduinoISP
