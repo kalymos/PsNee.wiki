@@ -72,7 +72,7 @@ For example, if you insert a PAL game into your modded system and try to play it
 To avoid this issue, I recommend buying a cheap composite-to-HDMI converter. These devices convert the unusual analog signal from a game of another region into a standard HDMI signal, ensuring compatibility with your TV.
 
 ## Japanese consoles and video glitches with PAL games
-Japanese consoles with specific clock signals can produce a bad video signal when playing PAL games. A known solution is to replace the crystal oscillator with a pulse generator. More details are available at: https://github.com/L10N37/PSXTAL for more information.  
+Japanese consoles with specific clock signals can produce a bad video signal when playing PAL games. [A known solution](https://github.com/consolesunleashed/sony-playstation-multi-output-frequency-oscillator).  
 
 ## Things just for curiosity  
 - [List of motherboards by console version number](List-of-motherboards-by-console-version-number)
