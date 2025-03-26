@@ -1,3 +1,5 @@
+Normally the game lists available below will not work properly with PSNee mode (I have not personally tested this list, but if someone has the courage to do so and let me know the results, I will be happy to correct the lists).  
+
 Since the end of 1998 Sony introduced the first protected PlayStation games in Japan ([PoPoRogue](https://consolecopyworld.com/psx/psx_poporogue.shtml)). They added extra code, called LibCrypt, could detect if a Mod-Chip was being used. When it detected it then game could not be played.  
 
 About 6 months later the LibCrypt protection was also used on European PAL games ([Medievil](https://consolecopyworld.com/psx/psx_medievil.shtml)) and now also US games are being protected.  
