@@ -3,7 +3,7 @@ Towards the end of the PlayStation 1’s life Sony released a slim model called 
 ![PU-41](https://github.com/kalymos/PsNee/blob/master/images/motherboard/PM-41.png)
 
 ### About the points
-For models SCPH-101,SCPH-103, you can ignore the RESET. On the other hand, the model SCPH-102and SCPH-100, you will have to use the RESET point, and the BIOS points.All of the points are fairly easy to solder.
+For models SCPH-101,SCPH-103, you can ignore the BIOS points. On the other hand, the model SCPH-102 and SCPH-100, you will have to use the  BIOS points. All of the points are fairly easy to solder.
 
 ### Installation tips 
 Here are some tips I have for you when you are soldering your chip into the PM-41.
