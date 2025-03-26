@@ -32,6 +32,7 @@
 - [Guide for using BIOS dumper](Guide-for-using-BIOS-dumper)  
 ### Why it doesn't work!  
 - [Programming via ISP](https://github.com/kalymos/PsNee/wiki/Programming-via-ISP)  
+- [The fuses](https://github.com/kalymos/PsNee/wiki/The-fuses)
 - [The LibCrypt protection](https://github.com/kalymos/PsNee/wiki/LibCrypt/_edit)  
 ### The rest is for curiosity  
 - [Motherboards by console version number](List-of-motherboards-by-console-version-number)  
