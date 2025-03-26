@@ -5,6 +5,6 @@ About 6 months later the LibCrypt protection was also used on European PAL games
 The LibCrypt protection uses a Digital ID (16 bit key), which is stored in the SubChannel of a CD-ROM. Until now there have been 4 different protection schemes: LC1, LC2, LC3 & LC4  
 Here is an overview of all currently Protected PlayStation Games:  
 
-Protected Games [UK/PAL]](https://consolecopyworld.com/psx/psx_protected_games_uk.shtml)  
-Protected Games [JAP/NTSC]](https://consolecopyworld.com/psx/psx_protected_games_jap.shtml)  
-Protected Games [US/NTSC]](https://consolecopyworld.com/psx/psx_protected_games_us.shtml)  
+Protected Games [UK/PAL](https://github.com/kalymos/PsNee/wiki/Protected-Games-%5BPAL%5D)  
+Protected Games [JAP/NTSC](https://github.com/kalymos/PsNee/wiki/Protected-Games-%5BJAP-NTSC%5D)  
+Protected Games [US/NTSC](https://github.com/kalymos/PsNee/wiki/Protected-Games-%5BUS-NTSC%5D)  
