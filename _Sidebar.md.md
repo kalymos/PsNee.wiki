@@ -35,6 +35,8 @@
 - [The fuses](https://github.com/kalymos/PsNee/wiki/The-fuses)
 - [The LibCrypt protection](https://github.com/kalymos/PsNee/wiki/LibCrypt/_edit)  
 ### The rest is for curiosity  
+- [Table of different BIOS versions and associated models](https://github.com/kalymos/PsNee/wiki/Table-of-different-BIOS-versions-and-associated-models)  
 - [Motherboards by console version number](List-of-motherboards-by-console-version-number)  
 - [PlayStation 1 modchip history](https://github.com/kalymos/PsNee/wiki/PlayStation-1-modchip-history)  
 - [My test material](https://github.com/kalymos/PsNee/wiki/My-test-material)
+
