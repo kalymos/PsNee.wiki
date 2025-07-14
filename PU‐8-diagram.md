@@ -20,7 +20,7 @@ have to use the RESET point, and the BIOS points.
 
 ### Installation tips
 Here are some tips I have for you when you are
-soldering your chip into the PU-7.
+soldering your chip into the PU-8.
 * Cut your wires to be as short and direct as
 possible.
 * You don’t need to connect pins one and two of
