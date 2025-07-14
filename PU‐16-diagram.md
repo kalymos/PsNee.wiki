@@ -9,7 +9,7 @@ Apparently there were only around 10,000 of these made, and they were primarily 
 
 ### Installation tips
 Here are some tips I have for you when you are
-soldering your chip into the PU-8.
+soldering your chip into the PU-16.
 * Cut your wires to be as short and direct as
 possible.
 * You don’t need to connect pins one and two of
