@@ -1,7 +1,7 @@
 According to Wikipedia the PU-16 was only found in the SCPH-5903. This is a very unique board in that it was only released for the Asian market, and was only in a single model, and it was colored
 white instead of grey.
 
-The SCPH-5903 is the only PS1 model that can play video CD movies. The system also has the RCA video plugs like the original SCPH-100x models did.
+The SCPH-5903 is the only PS1 model that can play VCD movies. The system also has the RCA video plugs like the original SCPH-100x models did.
 
 Apparently there were only around 10,000 of these made, and they were primarily in Hong Kong.
 
