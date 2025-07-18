@@ -19,6 +19,6 @@ And once the Arduino iDE restarts you will be able to access it from. Tools -> B
 
 For the record, I am giving you here the correct fuse configurations.  
 * ATmega, H: DF, L: EE, E: FD  
-* ATtiny, H: DF, L: E2, E: FD  
+* ATtiny, H: DF, L: E2, E: FF  
 
 If you want to learn more about fuses, go see the [Fuse Calculator](https://www.engbedded.com/fusecalc/)
