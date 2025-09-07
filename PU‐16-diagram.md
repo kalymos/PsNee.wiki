@@ -1,3 +1,5 @@
+# Currently, if you install the mode, you will no longer be able to play Video CDs.
+
 According to Wikipedia the PU-16 was only found in the SCPH-5903. This is a very unique board in that it was only released for the Asian market, and was only in a single model, and it was colored
 white instead of grey.
 
