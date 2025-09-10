@@ -35,11 +35,12 @@ For ATmega32U4 you can use this [diagram](https://github.com/kalymos/PsNee/wiki/
 https://docs.arduino.cc/built-in-examples/arduino-isp/ArduinoISP/  
 
 ## Part 4:
-### Install the PSNeeCore file in the arduino/hardware/ directory, if it does not exist create it.  
+### Install the PSNeecore
+* Install the PSNeecore file in the arduino/hardware/ directory, If the hardware file does not exist, it must be created.
 - Windows: C:\Users\{username}\Documents\Arduino\hardware  
 - macOS: /Users/{username}/Documents/Arduino/hardware  
 - Linux: /home/{username}/Arduino/hardware  
-- reboot arduino
+* reboot arduino
 
 
 ## Part 4:
