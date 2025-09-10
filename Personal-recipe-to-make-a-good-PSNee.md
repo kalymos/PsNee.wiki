@@ -36,7 +36,7 @@ https://docs.arduino.cc/built-in-examples/arduino-isp/ArduinoISP/
 
 ## Part 4:
 ### Install the PSNeecore
-* Install the PSNeecore file in the arduino/hardware/ directory, If the hardware file does not exist, it must be created.
+* Install the PSNeecore directory in the arduino/hardware/ directory, If the hardware directory does not exist, it must be created.
 - Windows: C:\Users\{username}\Documents\Arduino\hardware  
 - macOS: /Users/{username}/Documents/Arduino/hardware  
 - Linux: /home/{username}/Arduino/hardware  
