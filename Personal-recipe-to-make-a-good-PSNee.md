@@ -36,9 +36,10 @@ https://docs.arduino.cc/built-in-examples/arduino-isp/ArduinoISP/
 
 ## Part 4:
 ### Install the PSNeeCore file in the arduino/hardware/ directory, if it does not exist create it.  
-- Windows: C:\Users\{username}\Documents\Arduino  
-- macOS: /Users/{username}/Documents/Arduino  
-- Linux: /home/{username}/Arduino  
+- Windows: C:\Users\{username}\Documents\Arduino\hardware  
+- macOS: /Users/{username}/Documents/Arduino/hardware  
+- Linux: /home/{username}/Arduino/hardware  
+- reboot arduino
 
 
 ## Part 4:
