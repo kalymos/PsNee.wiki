@@ -18,7 +18,10 @@ As mentioned in the tutorials, you can simply install it in your arduino/hardwar
 And once the Arduino iDE restarts you will be able to access it from. Tools -> Board -> PSNeeCore  
 
 For the record, I am giving you here the correct fuse configurations.  
-* ATmega, H: DF, L: EE, E: FD  
-* ATtiny, H: DF, L: E2, E: FF  
+
+| Board  | High | Low | Extended |
+|--------|------|-----|----------|
+| ATmega | DF | EE | FD |
+| ATtiny | DF | E2 | FF |
 
 If you want to learn more about fuses, go see the [Fuse Calculator](https://www.engbedded.com/fusecalc/)
