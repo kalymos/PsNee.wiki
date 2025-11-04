@@ -25,4 +25,4 @@ For the record, I am giving you here the correct fuse configurations.
 | ATmega328PB         | DF   | EE  | F5       |
 | ATtiny              | DF   | E2  | FF       |
 
-If you want to learn more about fuses, go see the [Fuse Calculator](https://www.engbedded.com/fusecalc/)
+If you want to learn more about fuses, go see the [Fuse Calculator](https://www.engbedded.com/conffuse/)
