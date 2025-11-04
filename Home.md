@@ -11,8 +11,10 @@
     • Choosing your compilation options.
     • Compilation.
     • Configure fuses. 
-        ◦ ATmega, H: DF, L: EE, E: FD
-        ◦ ATtiny, H: DF, L: E2, E: FF
+| MCU family  | High | Low | Extended |
+|--------|------|-----|----------|
+| ATmega | DF | EE | FD |
+| ATtiny | DF | E2 | FF |
     • Injecting the code into the target.
     • Soldering the modchip according to the diagrams.
 
