@@ -23,6 +23,6 @@ For the record, I am giving you here the correct fuse configurations.
 |---------------------|------|-----|----------|
 | ATmega 328/168/32u4 | DF   | EE  | FD       |
 | ATmega328PB         | DF   | EE  | F5       |
-| ATtiny              | DF   | E2  | FF       |
+| ATtiny              | DF   | E2  | FD       |
 
 If you want to learn more about fuses, go see the [Fuse Calculator](https://www.engbedded.com/conffuse/)
