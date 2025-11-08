@@ -15,7 +15,7 @@
 |---------------------|------|-----|----------|
 | ATmega 328/168/32u4 | DF   | EE  | FD       |
 | ATmega328PB         | DF   | EE  | F5       |
-| ATtiny              | DF   | E2  | FF       |
+| ATtiny              | DF   | E2  | FD       |
     • Injecting the code into the target.
     • Soldering the modchip according to the diagrams.
 
