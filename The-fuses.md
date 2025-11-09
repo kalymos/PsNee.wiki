@@ -20,7 +20,7 @@ And once the Arduino iDE restarts you will be able to access it from. Tools -> B
 For the record, I am giving you here the correct fuse configurations.  
 
 | MCU family          | High | Low | Extended |
-|---------------------|------|-----|----------|
+|:-                   | :-:  | :-: |   :-:    |
 | ATmega 328/168/32u4 | DF   | EE  | FD       |
 | ATmega328PB         | DF   | EE  | F5       |
 | ATtiny              | DF   | E2  | FD       |
