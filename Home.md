@@ -11,12 +11,14 @@
     • Choosing your compilation options.
     • Compilation.
     • Configure fuses. 
+
 | MCU family          | High | Low | Extended |
 |    :-               |  :-: | :-: |   :-:    |
 | ATmega 328/168      | DF   | EE  | FD       |
 | ATmega 328PA/32u4   | DF   | EE  | FB       |
-| ATmega328PB         | DF   | EE  | F5       |
-| ATtiny              | DD   | E2  | FF       |
+| ATmega 328PB        | DF   | EE  | F5       |
+| ATtiny 25/45/85     | DD   | E2  | FF       |
+
     • Injecting the code into the target.
     • Soldering the modchip according to the diagrams.
 
