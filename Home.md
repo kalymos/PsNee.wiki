@@ -1,9 +1,9 @@
 ## MCU currently supported.
-|       MCU        |         Arduino              |
-|:-:               |:-:                           |  
-|  ATmega328/168   |  Uno/Mini/Mini Pro           |  
-|  ATmega32u4      |  Leonardo/Micro/Micro Pro    |  
-|  ATtiny25/45/85* |                              |  
+|       MCU        |         Arduino          |
+|       :-         |           :-:            |  
+|  ATmega328/168   |  Uno/Mini/Mini Pro       |  
+|  ATmega32u4      | Leonardo/Micro/Micro Pro |  
+|  ATtiny25/45/85* |                          |  
 
 *Not compatible with the BIOS patch  
 
@@ -12,7 +12,7 @@
     • Compilation.
     • Configure fuses. 
 | MCU family          | High | Low | Extended |
-|---------------------|------|-----|----------|
+|    :-               |  :-: | :-: |   :-:    |
 | ATmega 328/168/32u4 | DF   | EE  | FD       |
 | ATmega328PB         | DF   | EE  | F5       |
 | ATtiny              | DF   | E2  | FD       |
