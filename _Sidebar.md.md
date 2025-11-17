@@ -32,7 +32,7 @@
 - [Guide for using BIOS dumper](Guide-for-using-BIOS-dumper)  
 ### Video tutorial
 - [Installation of the mode, without a BIOS patch.](https://youtu.be/CtboHU-z7Z8?si=73PGiSpQLETtKNYF)
-- [Optical drive maintenance](https://youtu.be/X3eUDmh3s5s?si=x77saY0nO4_WnJ6h)
+- [Optical drive maintenance](https://youtu.be/cnNTnlaD3rI?si=6wdzLPYjIcguxJIU)
 ### Why it doesn't work!  
 - [Programming via ISP](https://github.com/kalymos/PsNee/wiki/Programming-via-ISP)  
 - [The fuses](https://github.com/kalymos/PsNee/wiki/The-fuses)
