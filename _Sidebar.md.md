@@ -31,7 +31,7 @@
 - [Just what you need to know to know your BIOS with BIOS Dumper 2.6](Just-what-you-need-to-know-to-know-your-BIOS-with-BIOS-Dumper-2.6.)
 - [Guide for using BIOS dumper](Guide-for-using-BIOS-dumper)  
 ### Video tutorial
-- [Installation of the mode, without a BIOS patch.](https://youtu.be/CtboHU-z7Z8?si=73PGiSpQLETtKNYF)
+- [Installation of the mode, without a BIOS patch.](https://youtu.be/CtboHU-z7Z8?si=73PGiSpQLETtKNYF) by AldebotTech.
 - [Optical drive maintenance](https://youtu.be/cnNTnlaD3rI?si=6wdzLPYjIcguxJIU)
 ### Why it doesn't work!  
 - [Programming via ISP](https://github.com/kalymos/PsNee/wiki/Programming-via-ISP)  
