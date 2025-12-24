@@ -10,6 +10,17 @@ For models SCPH-xxx1, SCPH-xxx2, all the points are on the back, and you can ign
 
 ![BIOS 32pin SCPH_3500_5000_5500](https://github.com/kalymos/PsNee/blob/master/images/BIOS/32p%20SCPH%203500-%3E5500-pic.png)
 
+|PU-18 <br> motherboard revision number|
+|      :------------------------:      |
+|1-664-537-11                          |
+|1-664-537-21                          |
+|1-664-537-31                          |
+|1-664-537-41                          |
+|1-664-537-52                          |
+|1-664-537-62                          |
+|1-664-537-72                          |
+|1-664-537-82                          |
+
 ### Installation tips
 Here are some tips I have for you when you are
 soldering your chip into the PU-18.
