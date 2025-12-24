@@ -8,6 +8,14 @@ For models SCPH-xxx1, SCPH-xxx2, you can ignore the RESET. On the other hand, th
 
 ![BIOS 32pin SCPH 100_102_7000_9000.png](https://github.com/kalymos/PsNee/blob/master/images/BIOS/32pin_SCPH_100_102_7000_9000.png)
 
+|PU-18 <br> motherboard revision number|
+|      :------------------------:      |
+|1-668-413-12                          |
+|1-668-413-22                          |
+|1-668-413-32                          |
+|1-668-413-42                          |
+|1-668-413-52                          |
+
 ### Installation tips
 Here are some tips I have for you when you are soldering your chip into the PU-20.
 * Cut your wires to be as short and direct as possible.
