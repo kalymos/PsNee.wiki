@@ -2,11 +2,25 @@
 This was one of the earlier PlayStation 1 board designs that included RCA composite video output ports on the back. Most SCPH-1001’s here in the United States had this board inside.
 Additionally many Japanese systems had this board including many SCPH-3000, SCPH-3500, and SCPH-5000’s.
 
-![PU-8 a](https://github.com/kalymos/PsNee/blob/master/images/motherboard/pu-8a.png)
+ ## EARLY
+![PU-8 EARLY](https://github.com/kalymos/PsNee/blob/master/images/motherboard/pu-8b.png)
 
-![PU-8 b](https://github.com/kalymos/PsNee/blob/master/images/motherboard/pu-8b.png)
+ ## LATE
+![PU-8 LATE](https://github.com/kalymos/PsNee/blob/master/images/motherboard/pu-8a.png)
 
-Above are two installation diagrams for two different versions of the PU-8. The easiest way to know which you have is to look at the size of the Mechacon controller chip (next to SUBQ and SCLK/SQCK). If it’s large, use the bottom diagram, if it’s small, use the top diagram.
+Above are two installation diagrams for two different versions of the PU-8. The easiest way to determine which one you have is to compare the serial number on your motherboard with the table below.
+|PU-8 <br> motherboard revision number|
+|      :------------------------:     |
+|EARLY                                |
+|1-658-467-11                         |
+|1-658-467-12                         |
+|1-658-467-13                         |
+|LATE                                 |
+|1-658-467-21                         |
+|1-658-467-22                         |
+|1-658-467-23                         |
+|1-658-467-41                         |
+|1-658-467-42                         |
 
 ### About the points
 For models SCPH-xxx1, SCPH-xxx2, all the points
@@ -31,3 +45,4 @@ position your chip for a cleaner installation.
 * Try to position your chip towards the middle of
 where all the wires need to go, to minimize wire
 length.
+
