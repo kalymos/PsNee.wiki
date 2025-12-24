@@ -3,6 +3,12 @@ Towards the end of the SCPH-10x PSone production Sony revised the board slightly
 
 ![PU-41 (2)](https://github.com/kalymos/PsNee/blob/master/images/motherboard/PM-41%202.png)
 
+|PM-41 (2) <br> motherboard revision number|
+|      :------------------------:          |
+|1-679-335-71                              |
+|P-161125S-41-71                           |
+|P-161125S-41-81                           |
+
 Installation tips
 Here are some tips I have for you when you are soldering your chip into the PM-41 (2).
 * Cut your wires to be as short and direct as possible.
