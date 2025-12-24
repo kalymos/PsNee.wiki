@@ -8,7 +8,7 @@ For models SCPH-xxx1, SCPH-xxx2, you can ignore the RESET. On the other hand, th
 
 ![BIOS 32pin SCPH 100_102_7000_9000.png](https://github.com/kalymos/PsNee/blob/master/images/BIOS/32pin_SCPH_100_102_7000_9000.png)
 
-|PU-18 <br> motherboard revision number|
+|PU-20 <br> motherboard revision number|
 |      :------------------------:      |
 |1-668-413-12                          |
 |1-668-413-22                          |
