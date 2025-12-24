@@ -8,6 +8,9 @@ The SCPH-5903 is the only PS1 model that can play VCD movies. The system also ha
 Apparently there were only around 10,000 of these made, and they were primarily in Hong Kong.
 
 ![](https://github.com/kalymos/PsNee/blob/master/images/motherboard/PU-16.png)
+|PU-16 <br> motherboard revision number|
+|      :------------------------:      |
+|1-665-191-11                          |
 
 ### Installation tips
 Here are some tips I have for you when you are
