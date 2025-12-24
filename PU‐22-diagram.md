@@ -10,11 +10,11 @@ All of the points are fairly easy to solder toThis diagram is fairly straightfor
 
 |PU-22 <br> motherboard revision number|
 |      :------------------------:      |
-|1-674-987-11                          |
-|1-674-987-21                          |
-|1-674-987-31                          |
-|1-674-987-41                          |
-|1-674-987-51                          |
+|1-674-858-11                          |
+|1-674-858-21                          |
+|1-674-858-31                          |
+|1-674-858-41                          |
+|1-674-858-51                          |
 
 Installation tips
 Here are some tips I have for you when you are soldering your chip into the PU-22.
