@@ -5,6 +5,16 @@ Towards the end of the PlayStation 1’s life Sony released a slim model called 
 ### About the points
 For models SCPH-101,SCPH-103, you can ignore the BIOS points. On the other hand, the model SCPH-102 and SCPH-100, you will have to use the  BIOS points. All of the points are fairly easy to solder.
 
+|PM-41 <br> motherboard revision number|
+|      :------------------------:      |
+|1-679-335-11                          |
+|1-679-335-21                          |
+|1-679-335-31                          |
+|1-679-335-41                          |
+|1-679-335-51                          |
+|1-679-335-61                          |
+|6P-172143S11-B3                       |
+
 ### Installation tips 
 Here are some tips I have for you when you are soldering your chip into the PM-41.
 * Cut your wires to be as short and direct as possible.
