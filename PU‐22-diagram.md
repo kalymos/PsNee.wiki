@@ -8,6 +8,14 @@ This board was used primarily with the SCPH-7500 series of systems.
 For models SCPH-xxx1, SCPH-xxx2, you can ignore the RESET. On the other hand, the model and SCPH_xxx0, you will have to use the RESET point, and the BIOS points.
 All of the points are fairly easy to solder toThis diagram is fairly straightforward. Be careful when soldering to the capacitor that connects to VCC and GND. In particular, the GND point can easily be bridged to nearby pins/pads.
 
+|PU-22 <br> motherboard revision number|
+|      :------------------------:      |
+|1-674-987-11                          |
+|1-674-987-21                          |
+|1-674-987-31                          |
+|1-674-987-41                          |
+|1-674-987-51                          |
+
 Installation tips
 Here are some tips I have for you when you are soldering your chip into the PU-22.
 * Cut your wires to be as short and direct as possible.
