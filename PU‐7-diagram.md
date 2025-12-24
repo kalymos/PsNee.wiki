@@ -12,9 +12,10 @@ on the back, and you can ignore the RESET. On the
 other hand, the model and SCPH_xxx0, you will have
 to use the RESET point, and the BIOS points.
 
-![BIOS 32p SCPH 1000-3000](https://github.com/kalymos/PsNee/blob/master/images/BIOS/32p%20SCPH%201000-3000-pic.png)
 
 ![BIOS 40p SCPH 1000-3000](https://github.com/kalymos/PsNee/blob/master/images/BIOS/40p%20SCPH%201000-3000-pic.png)
+
+![BIOS 32p SCPH 1000-3000](https://github.com/kalymos/PsNee/blob/master/images/BIOS/32p%20SCPH%201000-3000-pic.png)
 
 ### Installation tips
 Here are some tips I have for you when you are
@@ -29,3 +30,13 @@ position your chip for a cleaner installation.
 * Try to position your chip towards the middle of
 where all the wires need to go, to minimize wire
 length.
+
+|PU-7 <br> motherboard revision number|
+|      :------------------------:     |
+|1-655-322-11                         |
+|1-655-322-13                         |
+|1-655-322-13A                        |
+|1-655-322-14                         |
+|1-655-322-14A                        |
+|1-655-322-15                         |
+|1-655-322-16                         |
