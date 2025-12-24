@@ -6,6 +6,14 @@ The last version of the original PlayStation 1 design was the SCPH-900x. Most of
 ### About the points
 For models SCPH-xxx1, SCPH-xxx2, you can ignore the RESET. On the other hand, the model and SCPH_xxx0, you will have to use the RESET point, and the BIOS points.All of the points are fairly easy to solder.
 
+|PU-23 <br> motherboard revision number|
+|      :------------------------:      |
+|1-674-987-11                          |
+|1-674-987-21                          |
+|1-674-987-31                          |
+|1-674-987-41                          |
+|1-674-987-51                          |
+
 ### Installation tips
 Here are some tips I have for you when you are soldering your chip into the PU-23.
 * Cut your wires to be as short and direct as possible.
