@@ -6,6 +6,7 @@ Towards the end of the SCPH-10x PSone production Sony revised the board slightly
 |PM-41 (2) <br> motherboard revision number|
 |      :------------------------:          |
 |1-679-335-71                              |
+|1-679-335-82                              |
 |P-161125S-41-71                           |
 |P-161125S-41-81                           |
 
