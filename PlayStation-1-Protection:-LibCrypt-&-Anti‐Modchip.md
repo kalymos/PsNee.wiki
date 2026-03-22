@@ -19,4 +19,4 @@
 
 Protected Games [PAL](https://github.com/kalymos/PsNee/wiki/Protected-Games-%5BPAL%5D)  
 Protected Games [NTSC J](https://github.com/kalymos/PsNee/wiki/Protected-Games-%5BNTSC-J%5D)  
-Protected Games [NTSC U/C](https://github.com/kalymos/PsNee/wiki/Protected-Games-%5BUS-NTSC%5D)  
+Protected Games [NTSC U/C](https://github.com/kalymos/PsNee/wiki/Protected-Games-%5BNTSC-U%7CC%5D)  
