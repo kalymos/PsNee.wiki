@@ -36,7 +36,7 @@
 ### Why it doesn't work!  
 - [Programming via ISP](https://github.com/kalymos/PsNee/wiki/Programming-via-ISP)  
 - [The fuses](https://github.com/kalymos/PsNee/wiki/The-fuses)
-- [The LibCrypt protection](https://github.com/kalymos/PsNee/wiki/LibCrypt/_edit)  
+- [PlayStation 1 Protection: LibCrypt & Anti-Modchip](#playstation-1-protection-libcrypt--anti-modchip)  
 ### The rest is for curiosity  
 - [Table of different BIOS versions and associated models](https://github.com/kalymos/PsNee/wiki/Table-of-different-BIOS-versions-and-associated-models)  
 - [Motherboards by console version number](List-of-motherboards-by-console-version-number)  
