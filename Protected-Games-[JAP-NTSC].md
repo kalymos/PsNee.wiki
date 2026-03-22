@@ -1,44 +1,38 @@
-## Protected Games [JAP/NTSC]  
-
-Ape Escape  
-Beat Mania-Gottamix  
-Biohazard 3  
-Breath Of Fire 4  
-Bust a move 2  
-Bust a Move 2 Dance Heaven Mix  
-Chase the Express  
-Chocobo Racing  
-Clash of the Superheroes EX Edition  
-Dance Dance Revolution  
-Dancing blade Katte ni Momotenshi II  
-Exceed My Corpse  
-Final Fantasy VIII  
-Global Force  
-Guitar Freaks  
-Gungage  
-Justice Academy 2  
-Konami 80's Arcade Gallery  
-Legend of Dragoon  
-Legend of Mana  
-Lord of Monsters  
-Magical Tetris Charange featuring Mickey  
-Marvel vs. Capcom  
-Metal Gear Solid Integral  
-Omega Boost  
-Parappa 2 (Um Jamma Lammy)  
-Pop n Music Animation Melody  
-Poprogue  
-Robbit Mon Dieu  
-Saga Frontier 2  
-Sarugecchu  
-Silent Hill  
-Spyro the Dragon  
-Street Fighter EX 2  
-Street Fighter EX 2 Plus  
-Tabidachi  
-Tabidachi no uta  
-Tears of Eden  
-Tokimeki Memorial Drama Series Vol.3  
-UmJammer Lammy  
-Wild Arms 2  
-Winning Eleven 2000  
+Game                               | ID (SLPS/SCPS) | Protection   | Version
+--                                 | --             | --           | --
+PoPoRogue                          | SCPS-10065     | LibCrypt     | LC1
+Ape Escape (Saru Getchu)           | SCPS-10090     | Anti-Modchip | N/A
+Beat Mania Gotta Mix               | SLPM-86227     | Anti-Modchip | N/A
+Biohazard 3: Last Escape           | SLPS-02300     | Anti-Modchip | N/A
+Breath of Fire IV                  | SLPS-02820     | Anti-Modchip | N/A
+Bust A Move 2: Dance Tengoku Mix   | SLPS-01930     | Anti-Modchip | N/A
+Chase the Express                  | SCPS-10118     | Anti-Modchip | N/A
+Chocobo Racing                     | SLPS-01900     | Anti-Modchip | N/A
+Cyberbots: Fullmetal Madness       | SLPS-02180     | Anti-Modchip | N/A
+Dance Dance Revolution 2nd ReMix   | SLPM-86290     | Anti-Modchip | N/A
+Dancing Blade 2                    | SLPS-02100     | Anti-Modchip | N/A
+Dino Crisis                        | SLPS-02180     | Anti-Modchip | N/A
+Exceed My Corpse (Ore no Shikabane)| SCPS-10088     | Anti-Modchip | N/A
+Final Fantasy VIII                 | SLPS-01880     | Anti-Modchip | N/A
+Global Force                       | SLPS-01950     | Anti-Modchip | N/A
+Guitar Freaks                      | SLPM-86255     | Anti-Modchip | N/A
+Gungage                            | SLPM-86230     | Anti-Modchip | N/A
+Iwatobi Penguin: Rocky & Hopper    | SLPS-01050     | Anti-Modchip | N/A
+Konami 80's Arcade Gallery         | SLPM-86228     | Anti-Modchip | N/A
+Legend of Dragoon                  | SCPS-10119     | Anti-Modchip | N/A
+Legend of Mana                     | SLPS-02170     | Anti-Modchip | N/A
+Lord of Monsters                   | SCPS-10078     | Anti-Modchip | N/A
+Magical Tetris Challenge (Mickey)  | SLPS-01828     | Anti-Modchip | N/A
+Marvel vs. Capcom: EX Edition      | SLPS-02000     | Anti-Modchip | N/A
+Metal Gear Solid Integral          | SLPS-02100     | Anti-Modchip | N/A
+Omega Boost                        | SCPS-10085     | Anti-Modchip | N/A
+Pop'n Music Animation Melody       | SLPM-86590     | Anti-Modchip | N/A
+Robbit Mon Dieu                    | SCPS-10110     | Anti-Modchip | N/A
+SaGa Frontier 2                    | SLPS-01990     | Anti-Modchip | N/A
+Silent Hill                        | SLPM-86192     | Anti-Modchip | N/A
+Spyro the Dragon                   | SCPS-10076     | Anti-Modchip | N/A
+Street Fighter EX 2 Plus           | SLPS-02400     | Anti-Modchip | N/A
+Tokimeki Memorial Drama Vol.3      | SLPM-86210     | Anti-Modchip | N/A
+UmJammer Lammy                     | SCPS-10082     | Anti-Modchip | N/A
+Wild Arms 2nd Ignition             | SCPS-10089     | Anti-Modchip | N/A
+Winning Eleven 2000                | SLPM-86580     | Anti-Modchip | N/A
