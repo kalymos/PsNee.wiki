@@ -18,5 +18,5 @@
    "Stealth" chips like PSNee can bypass Anti-Modchip by turning off after the console boots. However, they cannot bypass LibCrypt. If the 16-bit key is missing from the burned CD-R, the game will still fail or trigger in-game bugs.  
 
 Protected Games [PAL](https://github.com/kalymos/PsNee/wiki/Protected-Games-%5BPAL%5D)  
-Protected Games [NTSC J](https://github.com/kalymos/PsNee/wiki/Protected-Games-%5BJAP-NTSC%5D)  
+Protected Games [NTSC J](https://github.com/kalymos/PsNee/wiki/Protected-Games-%5BNTSC-J%5D)  
 Protected Games [NTSC U/C](https://github.com/kalymos/PsNee/wiki/Protected-Games-%5BUS-NTSC%5D)  
