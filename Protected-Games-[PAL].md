@@ -1,11 +1,10 @@
-
 Game                               | ID (SLES/SCES) | Protection   | Version
 --                                 | --             | --           | --
-Ape Escape                         | SCES-01928     | Anti-Modchip | N/A
-Legend of Dragoon                  | SCES-03043     | Anti-Modchip | N/A
-UmJammer Lammy                     | SCES-01742     | Anti-Modchip | N/A
-Vib-Ribbon                         | SCES-02873     | Anti-Modchip | N/A
-Wild Arms                          | SCES-01153     | Anti-Modchip | N/A
+Wild Arms                          | SCES-01153     | Anti-Modchip | v1*
+UmJammer Lammy                     | SCES-01742     | Anti-Modchip | v1*
+Vib-Ribbon                         | SCES-02873     | Anti-Modchip | v2*
+Ape Escape                         | SCES-01928     | Anti-Modchip | v2*
+Legend of Dragoon                  | SCES-03043     | Anti-Modchip | v2*
 Barbie Race & Ride                 | SLES-02319     | LibCrypt     | LC1
 Barbie Super Sports                | SLES-03478     | LibCrypt     | LC1
 Crash Team Racing                  | SCES-02105     | LibCrypt     | LC1
@@ -56,6 +55,10 @@ Formula 1 2000                     | SLES-02720     | LibCrypt     | LC4
 Formula 1 2001                     | SLES-03485     | LibCrypt     | LC4
 LMA Manager 2001                   | SLES-03144     | LibCrypt     | LC4
 TOCA World Touring Cars            | SLES-02572     | LibCrypt     | LC4
+
+*Note: Anti-Modchip versioning (v1/v2) is estimated based on release dates and publisher. 
+Exact versioning for LibCrypt (LC1-LC4) is confirmed by sub-channel data analysis.
+
 
 
 
