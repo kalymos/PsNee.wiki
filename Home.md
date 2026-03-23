@@ -15,7 +15,7 @@
 | MCU family          | High | Low | Extended |
 |    :-               |  :-: | :-: |   :-:    |
 | ATmega 328/168      | DF   | EE  | FE       |
-| ATmega 32u4         | DF   | EE  | FB       |
+| ATmega 32u4         | DF   | EE  | FE       |
 | ATmega 328PB*       | DF   | EE  | F7       |
 | ATtiny 25/45/85     | DD   | E2  | FF       |
 
