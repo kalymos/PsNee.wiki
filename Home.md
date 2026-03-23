@@ -16,7 +16,7 @@
 |    :-               |  :-: | :-: |   :-:    |
 | ATmega 328/168      | DF   | EE  | FD       |
 | ATmega 32u4         | DF   | EE  | FB       |
-| ATmega 328PB*       | DF   | EE  | F5       |
+| ATmega 328PB*       | DF   | EE  | F7       |
 | ATtiny 25/45/85     | DD   | E2  | FF       |
 
 *Not recommended: Chinese Nano v3 Atmega328pb blue cards (clocking problem).
