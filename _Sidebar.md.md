@@ -23,9 +23,9 @@
 - [BIOS V2.2j V3.0j 32PIN](BIOS-v2.2j-v3.0j-32PIN)  
 - [BIOS V4.0j -> 4.5e 32PIN](BIOS-v4.0j-‐---v4.5e-32PIN)  
 ### Other diagrams  
-- [PIN_LED](https://github.com/kalymos/PsNee/wiki/PIN_LED)  
-- [PIN_SWITCH](https://github.com/kalymos/PsNee/wiki/PIN_SWITCH)  
-- [ISP gateway](https://github.com/kalymos/PsNee/wiki/ISP-gateway)  
+- [PIN_LED](PIN_LED)  
+- [PIN_SWITCH](PIN_SWITCH)  
+- [ISP gateway](ISP-gateway)  
 ### BIOS Dumper 2.6
 - [Just what you need to know to know your BIOS with BIOS Dumper 2.6](Just-what-you-need-to-know-to-know-your-BIOS-with-BIOS-Dumper-2.6.)
 - [Guide for using BIOS dumper](Guide-for-using-BIOS-dumper)  
