@@ -1,21 +1,23 @@
+## Understanding Disc Protections: Anti-Modchip vs. LibCrypt
 
-- Regions & Origin
+### 1. Anti-Modchip Protection (Software)
+*   **Mechanism:** Software code within the game that detects if a modchip is active after the initial boot.
+*   **PsNee implementation:** PsNee is a stealth chip that uses precise timing for code injections. It stops sending data as soon as the console no longer requests it, preventing software detection.
 
-    NTSC-J: First to introduce protection in late 1998.  
-    PAL: Heavily adopted LibCrypt starting in 1999.  
-    NTSC U/C: Primarily relied on Anti-Modchip v2; LibCrypt was rarely used in this region.  
+### 2. LibCrypt Protection (Physical/Data)
+*   **Mechanism:** A 16-bit Digital ID stored in the Sub-Channel Q of the original disc. This is a data-level check, not a chip-level check.
+*   **PsNee limitation:** PsNee cannot bypass LibCrypt checks.
+*   **Solutions:**
+    1.  **ISO Patching:** Applying a PPF patch to the game image before burning.
+    2.  **Burning Speed:** Burning the disc at a low speed (1x to 4x) can sometimes preserve enough sub-channel data to pass the check without a patch, depending on the burner's quality.
 
-- Anti-Modchip vs. LibCrypt
+### Regional Differences
+*   **NTSC-J:** Protections introduced in late 1998.
+*   **PAL:** Wide use of LibCrypt (LC1 to LC4) starting in 1999.
+*   **NTSC-U/C:** Primarily used Anti-Modchip v2; LibCrypt is rare in this region.
 
-    Anti-Modchip: Software code that detects if a Mod-Chip is active. If found, it triggers an "error screen" and halts the game.  
-    LibCrypt: Uses a 16-bit Digital ID hidden in the Sub-Channel Q of the CD-ROM. It checks for a physical original disc, not the chip itself.  
-
-- Evolution (LC1 to LC4)
-
-   LibCrypt evolved through four versions (LC1-LC4). Each iteration made the mathematical link between the Sub-Channel key and the game's executable harder to crack or emulate.  
-- Modern Stealth Chips (PSNee)  
-
-   "Stealth" chips like PSNee can bypass Anti-Modchip by turning off after the console boots. However, they cannot bypass LibCrypt. If the 16-bit key is missing from the burned CD-R, the game will still fail or trigger in-game bugs.  
+> [!TIP]
+> If a game boots but has bugs (such as the controller being disabled), LibCrypt is likely the cause.
 
 Protected Games [PAL](https://github.com/kalymos/PsNee/wiki/Protected-Games-%5BPAL%5D)  
 Protected Games [NTSC J](https://github.com/kalymos/PsNee/wiki/Protected-Games-%5BNTSC-J%5D)  

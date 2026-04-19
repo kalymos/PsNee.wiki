@@ -35,7 +35,6 @@
 - [Optical drive maintenance](https://youtu.be/cnNTnlaD3rI?si=6wdzLPYjIcguxJIU) by TheRetroChannel.
 ### Why it doesn't work!  
 - [Programming via ISP](https://github.com/kalymos/PsNee/wiki/Programming-via-ISP)  
-- [The fuses](https://github.com/kalymos/PsNee/wiki/The-fuses)
 - [PlayStation 1 Protection: LibCrypt & Anti-Modchip](https://github.com/kalymos/PsNee/wiki/PlayStation-1-Protection:-LibCrypt-&-Anti%E2%80%90Modchip)  
 ### The rest is for curiosity  
 - [Table of different BIOS versions and associated models](https://github.com/kalymos/PsNee/wiki/Table-of-different-BIOS-versions-and-associated-models)  
