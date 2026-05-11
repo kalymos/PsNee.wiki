@@ -70,12 +70,12 @@ You can use the direct USB injection method **ONLY** if:
 - [PM‐41 (2) diagram](PM‐41-(2)-diagram)
 
 ## BIOS diagram
-To determine your BIOS version, which is essential for old Japanese models, the [BIOS dumper](Just-what-you-need-to-know-to-know-your-BIOS-with-BIOS-Dumper-2.6.) project works very well.
-- [BIOS V1.0j V1.1j 40PIN](BIOS-V1.0j-V1.1j-40PIN)
-- [BIOS V1.0j V1.1j 32PIN](BIOS-V1.0j-V1.1j-32PIN)
-- [BIOS V2.2j 40PIN](BIOS-v2.2j-40PIN)
-- [BIOS V2.2j V3.0j 32PIN](BIOS-v2.2j-v3.0j-32PIN)
-- [BIOS V4.0j -> 4.5e 32PIN](BIOS-v4.0j-‐---v4.5e-32PIN)
+To determine your BIOS version, which is essential for old Japanese models, the [BIOS dumper](Just-what-you-need-to-know-to-know-your-BIOS-with-BIOS-Dumper-2.6.) project works very well.  
+- [BIOS V1.0j V1.1j 40PIN](BIOS-V1.0j-V1.1j-40PIN)  
+- [BIOS V1.0j V1.1j 32PIN](BIOS-V1.0j-V1.1j-32PIN)  
+- [BIOS V2.2j 40PIN](BIOS-v2.2j-40PIN)   
+- [BIOS V2.2j V3.0j 32PIN](BIOS-v2.2j-v3.0j-32PIN)  
+- [BIOS V4.0j -> 4.5e 32PIN](BIOS-v4.0j-‐---v4.5e-32PIN)  
 
 ## Other diagrams  
 - [PIN_LED](https://github.com/kalymos/PsNee/wiki/PIN_LED)  
@@ -98,7 +98,11 @@ The supported chips are divided into two categories:
     *   **Physicality:** Larger footprint, requiring more space inside the console.
 *   **ATtiny-based (e.g., ATtiny25/45/85):**
     *   **Features:** **No BIOS patch support.** Limited to standard modchip functions. Always requires an ISP programmer for code injection.
-    *   **Physicality:** Very small size, allowing for easier integration on the motherboard.
+    *   **Physicality:** Very small size, allowing for easier integration on the motherboard.   
+    
+### PsNee for other platforms  
+- [PsNee_Aio Ch32v003f4p6](https://github.com/Crx91/PsNee_Aio/tree/main)
+- [PsNee_402 ATtiny402](https://github.com/Crx91/PsNee_402)
 
 ## PAL and NTSC incompatibility with your TV
 The PlayStation 1 output signal (PAL or NTSC) is determined by the region of the game being played. While the modchip unlocks the console's ability to run any game, it cannot change how your TV handles the signal.
