@@ -75,6 +75,8 @@ To determine your BIOS version, which is essential for old Japanese models, the 
 - [BIOS V2.2j 40PIN](BIOS-v2.2j-40PIN)  
 - [BIOS V2.2j V3.0j 32PIN](BIOS-v2.2j-v3.0j-32PIN)  
 - [BIOS V4.0j -> 4.5e 32PIN](BIOS-v4.0j-‐---v4.5e-32PIN)   
+  - [BIOS 40 PIN OUT](https://github.com/kalymos/PsNee/blob/master/images/BIOS/40p.png)
+  - [BIOS 32 PIN OUT](https://github.com/kalymos/PsNee/blob/master/images/BIOS/32p.png)
 
 ## Other diagrams  
 - [PIN_LED](https://github.com/kalymos/PsNee/wiki/PIN_LED)  
