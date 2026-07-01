@@ -41,6 +41,7 @@
 - [Programming via ISP](https://github.com/kalymos/PsNee/wiki/Programming-via-ISP)  
 - [PlayStation 1 Protection: LibCrypt & Anti-Modchip](https://github.com/kalymos/PsNee/wiki/PlayStation-1-Protection:-LibCrypt-&-Anti%E2%80%90Modchip)  
 ### The rest is for curiosity  
+- [Wobbling Mechanism and Evolution](https://github.com/kalymos/PsNee/wiki/Wobbling-Mechanism-and-Evolution)  
 - [Table of different BIOS versions and associated models](https://github.com/kalymos/PsNee/wiki/Table-of-different-BIOS-versions-and-associated-models)  
 - [Motherboards by console version number](List-of-motherboards-by-console-version-number)  
 - [PlayStation 1 modchip history](PlayStation-1-modchip-history)  
